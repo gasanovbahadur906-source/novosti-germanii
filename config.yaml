@@ -24,6 +24,34 @@ keywords:
   - Kartellparteien
   - Altparteien
   - Bürgergeld
+  # большая политика
+  - Putin
+  - Trump
+  - Selenskyj
+  - Ukraine
+  - Russland
+  - Kreml
+  - Kanzler
+  - Bundesregierung
+  - Bundestag
+  - Bundesrat
+  - Koalition
+  - Minister
+  - CDU
+  - CSU
+  - SPD
+  - Grüne
+  - Linke
+  - BSW
+  - Wagenknecht
+  - Klingbeil
+  - Söder
+  - Habeck
+  - Baerbock
+  - Pistorius
+  - Neuwahl
+  - Umfrage
+  - Eilmeldung
 
 # Обычные RSS-ленты сайтов
 rss:
@@ -55,6 +83,11 @@ google_news:
   - Weidel when:2h
   - site:nius.de when:3h
   - site:bild.de AfD when:3h
+  - Merz when:1h
+  - Trump Deutschland when:1h
+  - Putin when:1h
+  - Bundesregierung when:1h
+  - Eilmeldung Politik when:1h
 
 # YouTube-каналы. Можно писать @ник канала — бот сам найдёт его ID.
 # filter: false = присылать каждое новое видео канала.
@@ -108,4 +141,4 @@ telegram:
 russian: true
 
 # Сколько максимум сообщений за одну проверку (чтобы не заспамить)
-max_per_run: 15
+max_per_run: 20
