@@ -1,0 +1,35 @@
+name: Novosti Germanii
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # каждые 10 минут (GitHub иногда запускает с опозданием)
+  workflow_dispatch: {}       # кнопка «Run workflow» для ручного запуска
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Проверка новостей
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+        run: python bot.py
+      - name: Запомнить, что уже отправлено
+        run: |
+          git config user.name "afd-radar"
+          git config user.email "radar@users.noreply.github.com"
+          git add seen.json yt_channels.json || true
+          git diff --cached --quiet || git commit -m "seen update"
+          git push || true

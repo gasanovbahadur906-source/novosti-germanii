@@ -1,0 +1,111 @@
+# Какие источники бот проверяет и что присылает.
+# Можно править прямо на GitHub (карандаш «Edit»), бот подхватит со следующей проверки.
+
+# Ключевые слова. Новость приходит, только если в заголовке/описании есть хоть одно.
+# (Для источников с filter: false приходит всё подряд.)
+keywords:
+  - AfD
+  - Siegmund
+  - Weidel
+  - Chrupalla
+  - Büttner
+  - Brandmauer
+  - Höcke
+  - Verfassungsschutz
+  - Abschiebung
+  - abgeschoben
+  - Remigration
+  - Migration
+  - Asyl
+  - Rundfunkbeitrag
+  - Merz
+  - Dobrindt
+  - Stegner
+  - Kartellparteien
+  - Altparteien
+  - Bürgergeld
+
+# Обычные RSS-ленты сайтов
+rss:
+  - name: WELT
+    url: https://www.welt.de/feeds/latest.rss
+    filter: true
+  - name: WELT Politik
+    url: https://www.welt.de/feeds/section/politik.rss
+    filter: true
+  - name: Apollo News
+    url: https://apollo-news.net/feed/
+    filter: true
+  - name: Tichys Einblick
+    url: https://www.tichyseinblick.de/feed/
+    filter: true
+  - name: Junge Freiheit
+    url: https://jungefreiheit.de/feed/
+    filter: true
+  - name: MDR Sachsen-Anhalt
+    url: https://www.mdr.de/nachrichten/sachsen-anhalt/index-rss.xml
+    filter: true
+
+# Google News: ловит свежие статьи всех немецких СМИ (BILD, NIUS, MDR, t-online…) по запросу.
+# "when:2h" = только за последние 2 часа.
+google_news:
+  - AfD when:2h
+  - Siegmund AfD when:2h
+  - Büttner Verfassungsschutz when:6h
+  - Weidel when:2h
+  - site:nius.de when:3h
+  - site:bild.de AfD when:3h
+
+# YouTube-каналы. Можно писать @ник канала — бот сам найдёт его ID.
+# filter: false = присылать каждое новое видео канала.
+youtube:
+  - name: Jasmin Kosubek
+    handle: "@JasminKosubek"
+    filter: false
+  - name: Ungeskriptet (Ben Berndt)
+    handle: "@BenBerndt"
+    filter: false
+  - name: NIUS
+    handle: "@NIUS_de"
+    filter: true
+  - name: AfD-Fraktion Bundestag
+    handle: "@AfDFraktionimBundestag"
+    filter: false
+  - name: Deutschland-Kurier
+    handle: "@deutschlandkurier6819"
+    filter: true
+  - name: BILD
+    handle: "@BILD"
+    filter: true
+  - name: WELT Nachrichtensender
+    handle: "@WELTVideoTV"
+    filter: true
+  - name: Land Sachsen-Anhalt
+    handle: "@LandSachsenAnhalt"
+    filter: false
+  - name: phoenix
+    handle: "@phoenix"
+    filter: true
+
+# Публичные Telegram-каналы (бот читает их без входа: t.me/s/<ник>).
+# Сюда же стоит добавлять каналы политиков AfD — они дублируют туда посты из X и Instagram.
+# Если ника нет или канал закрыт, бот просто пропустит его.
+telegram:
+  - name: Deutschland-Kurier (TG)
+    handle: deutschlandkurier
+    filter: false
+  - name: AUF1 (TG)
+    handle: auf1tv
+    filter: true
+  - name: Achgut (TG)
+    handle: AchgutOfficial
+    filter: true
+  - name: AfD Rheinland-Pfalz (TG)
+    handle: afdrlp
+    filter: false
+
+# Переводить заголовки на русский (true/false)
+russian: true
+
+# Сколько максимум сообщений за одну проверку (чтобы не заспамить)
+max_per_run: 15
