@@ -1,12 +1,16 @@
 name: Novosti Germanii
 
+# Бот сам крутится ~5.5 часов, проверяет новости каждые 3 минуты,
+# а в конце сам себя перезапускает. Расписание (cron) — только запасной вариант,
+# потому что GitHub часто запускает его с большим опозданием.
 on:
   schedule:
-    - cron: "*/10 * * * *"   # каждые 10 минут (GitHub иногда запускает с опозданием)
-  workflow_dispatch: {}       # кнопка «Run workflow» для ручного запуска
+    - cron: "17 * * * *"
+  workflow_dispatch: {}
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: radar
@@ -15,21 +19,33 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - name: Проверка новостей
+      - name: Радар новостей (каждые 3 минуты)
         env:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
-        run: python bot.py
-      - name: Запомнить, что уже отправлено
         run: |
           git config user.name "afd-radar"
           git config user.email "radar@users.noreply.github.com"
-          git add seen.json yt_channels.json || true
-          git diff --cached --quiet || git commit -m "seen update"
-          git push || true
+          end=$((SECONDS + 19800))
+          while [ $SECONDS -lt $end ]; do
+            python bot.py || echo "ошибка проверки, продолжаю"
+            git add seen.json yt_channels.json || true
+            if ! git diff --cached --quiet; then
+              git commit -m "seen update" -q
+              git pull --rebase -q || true
+              git push -q || true
+            fi
+            sleep 180
+          done
+      - name: Перезапуск
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run radar.yml --ref main -R "$GITHUB_REPOSITORY"
