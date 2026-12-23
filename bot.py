@@ -119,9 +119,52 @@ def collect(cfg):
                 continue
             key = re.sub(r"\W+", "", p["title"].lower())[:80]
             items.append(dict(uid=p["id"], key=key, title=p["title"], link=p["link"],
-                              src=t["name"], icon="✈️", ts=p["ts"] or now, hits=hits))
+                              src=t["name"], icon="✈️", ts=p["ts"] or now, hits=hits,
+                              video=p.get("video", False)))
     items.sort(key=lambda x: x["ts"])
     return items
+
+
+VIDEO_WORDS = re.compile(r"(\bvideo\b|\bim video\b|\bvideo:|\bclip\b|/video/|/videos/|/mediathek/)", re.I)
+VIDEO_PAGE = re.compile(
+    r'(property="og:video|"@type"\s*:\s*"VideoObject"|<video[\s>]|youtube(?:-nocookie)?\.com/embed/'
+    r'|player\.vimeo\.com|jwplayer|brightcove|glomex|dailymotion\.com/embed|"contentUrl"\s*:\s*"[^"]+\.(?:mp4|m3u8))',
+    re.I)
+
+
+def real_url(link):
+    """Google News даёт ссылку-переадресацию — пробуем достать настоящую."""
+    if "news.google.com" not in link:
+        return link
+    try:
+        r = requests.get(link, headers=UA, timeout=15, cookies={"CONSENT": "YES+1"})
+        if "news.google.com" not in r.url:
+            return r.url
+        m = re.search(r'data-n-au="([^"]+)"', r.text)
+        if m:
+            return html.unescape(m.group(1))
+    except Exception:
+        pass
+    return None
+
+
+def has_video(item):
+    """True — в новости есть видео. Проверяем значок источника, слова в заголовке и саму страницу."""
+    if item.get("icon") == "▶️" or item.get("video"):
+        return True
+    if VIDEO_WORDS.search(item["title"]) or VIDEO_WORDS.search(item["link"]):
+        return True
+    if item.get("icon") == "✈️":
+        return False
+    url = real_url(item["link"])
+    if not url:
+        return False
+    try:
+        r = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"},
+                         timeout=15)
+        return bool(VIDEO_PAGE.search(r.text[:600000]))
+    except Exception:
+        return False
 
 
 def translate_ru(text):
@@ -153,8 +196,9 @@ def telegram_channel(handle):
                     ts = calendar.timegm(time.strptime(md.group(1)[:19], "%Y-%m-%dT%H:%M:%S"))
                 except Exception:
                     pass
+            vid = ("tgme_widget_message_video" in blk or "tgme_widget_message_roundvideo" in blk)
             out.append(dict(id=post, title=txt[:300] or "(видео/фото без текста)",
-                            link=f"https://t.me/{post}", ts=ts))
+                            link=f"https://t.me/{post}", ts=ts, video=vid))
     except Exception as ex:
         print("telegram channel fail", handle, ex)
     if not out:
@@ -194,7 +238,10 @@ def main():
         t = time.strftime("%H:%M", time.gmtime(i["ts"] + 3600))  # время Берлина (зимнее)
         tags = (" · " + ", ".join(i["hits"][:3])) if i["hits"] else ""
         ru = translate_ru(i["title"]) if cfg.get("russian", True) else None
-        text = (f"{i['icon']} <b>{html.escape(i['src'])}</b> · {t}{html.escape(tags)}\n"
+        vid = has_video(i)
+        badge = ("🎥 <b>ВИДЕО YouTube</b>\n" if i["icon"] == "▶️"
+                 else "🎥 <b>ЕСТЬ ВИДЕО</b>\n" if vid else "")
+        text = (badge + f"{i['icon']} <b>{html.escape(i['src'])}</b> · {t}{html.escape(tags)}\n"
                 + (f"🇷🇺 <b>{html.escape(ru)}</b>\n" if ru else "")
                 + f"🇩🇪 {html.escape(i['title'])}\n{i['link']}")
         if dry:
