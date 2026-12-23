@@ -60,13 +60,13 @@ google_news:
 # filter: false = присылать каждое новое видео канала.
 youtube:
   - name: Jasmin Kosubek
-    handle: "@JasminKosubek"
+    handle: "@JasminKosubekOriginal"
     filter: false
   - name: Ungeskriptet (Ben Berndt)
     handle: "@BenBerndt"
     filter: false
   - name: NIUS
-    handle: "@NIUS_de"
+    handle: "@niusde"
     filter: true
   - name: AfD-Fraktion Bundestag
     handle: "@AfDFraktionimBundestag"
