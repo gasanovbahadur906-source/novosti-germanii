@@ -96,7 +96,8 @@ youtube:
     handle: "@JasminKosubekOriginal"
     filter: false
   - name: Ungeskriptet (Ben Berndt)
-    handle: "@BenBerndt"
+    handle: "@ben_ungeskriptet"
+    channel_id: UCjkSqbf8E4MybdYmfhlW10A
     filter: false
   - name: NIUS
     handle: "@niusde"
@@ -118,6 +119,68 @@ youtube:
     filter: false
   - name: phoenix
     handle: "@phoenix"
+    filter: true
+  # улица: опросы и демонстрации
+  - name: Achim Winter
+    handle: "@Achim-Winter"
+    channel_id: UCKkImEi4eVyZ09iwSqP65sw
+    filter: false
+  - name: eingollan
+    handle: "@eingollan"
+    channel_id: UCmW4T08z29y3VDAkPOIpIjg
+    filter: false
+  - name: Apollo News (YouTube)
+    handle: "@apollonewsnet"
+    channel_id: UCR_iFmLcHBFxc3x3CA71xvw
+    filter: false
+  - name: Utopia TV Deutschland
+    handle: "@UtopiaDeutschland"
+    channel_id: UCh7UU4jFZWKzu1KxqDic_Og
+    filter: false
+  - name: Weichreite TV
+    handle: "@weichreite"
+    channel_id: UCyw8Tkb44AGA2eB8K9fRioQ
+    filter: false
+  - name: StraßenEcho TV
+    handle: "@StrassenEchoTV"
+    channel_id: UCb9E_FG_tbAJdxXehLRxO6A
+    filter: false
+  - name: marcant
+    handle: "@vollmarcant"
+    channel_id: UCMbiTMFu2Sm06aiKbxQ3ibg
+    filter: false
+  - name: Hannes Kreschel
+    handle: "@Hannes.Kreschel"
+    channel_id: UCsB4Hy9LG9Ra5NKmqWeyQfg
+    filter: false
+  - name: Strassenfuchs
+    handle: "@DerStrassenfuchs"
+    channel_id: UCrEUuzqD8Dd8tZareZKmmKg
+    filter: false
+  # интервью и подкасты
+  - name: Ungeskriptet Clips
+    handle: "@UngeskriptetClips"
+    channel_id: UCD1EA0kJ4KgBDfQ89f-4nQQ
+    filter: true
+  - name: Jung & Naiv
+    handle: "@tilojung"
+    channel_id: UCv1WDP5EiipMQ__C4Cg6aow
+    filter: false
+  - name: Hotel Matze
+    handle: "@HotelMatze"
+    channel_id: UCjRo7YkneL44wPDUW-aQoww
+    filter: true
+  - name: Oliver Pocher
+    handle: "@OliverPocher"
+    channel_id: UCMArwxbuD3I_gl3KwTJnvQA
+    filter: false
+  - name: Ulf Poschardt
+    handle: "@official_ulfposh"
+    channel_id: UCPgJnq1im57N-4mQGR4UgYg
+    filter: false
+  - name: Tim Gabel
+    handle: "@timgabelofficial"
+    channel_id: UCa2ikhDgZNB01WGmvI8784A
     filter: true
 
 # Публичные Telegram-каналы (бот читает их без входа: t.me/s/<ник>).
