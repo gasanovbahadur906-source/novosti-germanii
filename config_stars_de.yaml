@@ -6,7 +6,7 @@ flag: "🇩🇪"
 hl: de
 gl: DE
 max_per_run: 6
-max_per_day: 40
+max_per_day: 150
 
 names:
   - "Leyla Lahouar"

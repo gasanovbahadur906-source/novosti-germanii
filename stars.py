@@ -227,7 +227,9 @@ def run(code, dry):
         new.append(i)
     # сколько разных изданий пишут об одном человеке
     st["log"] = [x for x in st["log"] if now - x[2] < MULTI_WINDOW]
-    st["log"] += [[p, i["src"], now] for i in new if i["kind"] != "yt" for p in i["people"]]
+    known = {(p, s) for p, s, _ in st["log"]}
+    st["log"] += [[p, i["src"], now] for i in new if i["kind"] != "yt" for p in i["people"]
+                  if (p, i["src"]) not in known]
 
     def papers(i):
         return max([len({s for p, s, _ in st["log"] if p == q}) for q in i["people"]] or [0])
@@ -253,6 +255,10 @@ def run(code, dry):
     # первые три круга (все ленты) только запоминает, чтобы не завалить старым
     left = max(0, cfg["max_per_day"] - st["sent"])
     out = uniq if dry else [] if first or st["turn"] < 3 else uniq[: min(cfg["max_per_run"], left)]
+    if not dry and not first and st["turn"] >= 3:
+        for i in uniq[len(out):]:          # не влезло в лимит: не забываем, пришлём в следующий круг
+            uids.discard(i["uid"])
+            keys.discard(i["key"])
     hour = time.gmtime(now + H).tm_hour
     for i in out:
         text = message(cfg, i, translate_ru(i["title"]), papers(i))
