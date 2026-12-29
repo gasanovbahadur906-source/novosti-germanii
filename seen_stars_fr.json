@@ -27,7 +27,8 @@
 "CBMi8gFBVV95cUxNN01obVdDaU5VWVlpVEJYWVg0bmhYNElaRU9yQVJ0aUx4N1ZIelFSRHFtSlJPRWk4aHAxcWpMRjhsSnhmRHQySnFwQ0oycVFoMXFyMXZsdGlIU2tBYkZuWmdtZmxiZGluU2JpRlZ3NGdNYVZKbWVsUnJBUEk4VjluYUdfOTF5ZEhIX1A1QzBGWl9QRkxtc0JHNmhLNnZDdHdkRjBJQTBUOTJKSUxleDlJVVJhemFQeTJ1U0RxRk0wZFJJOVcxX3VlUTNpVy1EQmhWTjU1dnY5OHMwelU3elhZYmpZd19pUDB1Z3NvWTlwTVJUQQ",
 "yt:video:7rfe_LyAPyo",
 "CBMi4wFBVV95cUxPOTVBOG54cHJJWEVXZDJDRXN2Q3RZSk0wQzh1SGtxUmdOSUJ1OWpudWpQUU1aRG9DWF94QVZkWDNIRmlJVnBpOGpZcExrNV9Gcm1JRHlBSzZPdC00ZFhUdXJTRjFzSGlZc0pJRkhObXdNcEx4T3lndzVOZUdIVUJQTmdFaG1JN1p5eVdETnRRSXNMQ04zTHVxam5jS21weDJ2bThLV3JRTHg0XzQ0UDdfcGlidjJxc2tBSXVVRjV6azNWaGhHM1g4YUo4a1JMZ0EtSS1HVnNHekl6blRxN0g1UXZOMA",
-"CBMi_gFBVV95cUxPODR6SmZLNXRMLWo1czdzYVp1bGEyUXVDWkRhVnRXSzJXd0FyT3BRQ3Q3YXBNRERXNHRXOWJFQ3NpVS01YmpQWHlrUmdGYi0wNGVZTU1oZGRiNjAtYzcyaTFiNFBlanBkZmRmdDFPRzVaQk5seGt3YmJxcVF4cjFIVko1bVQ5NFdqbnBma20xeHBjMnR3NHpWbTdGWFJkWURXLVN1OEZuZ1d5SWVRWGRkeXM1U2tvQ2JBQ0R5NGlMbUpqeE9MQTlxQkE2MWs1Vi0tekdmNzFLWFIySVk1VGEtRmRlNVhUSFpwUHA3N3BIU1F4ektuUmJlOHo5ZlRiUQ"
+"CBMi_gFBVV95cUxPODR6SmZLNXRMLWo1czdzYVp1bGEyUXVDWkRhVnRXSzJXd0FyT3BRQ3Q3YXBNRERXNHRXOWJFQ3NpVS01YmpQWHlrUmdGYi0wNGVZTU1oZGRiNjAtYzcyaTFiNFBlanBkZmRmdDFPRzVaQk5seGt3YmJxcVF4cjFIVko1bVQ5NFdqbnBma20xeHBjMnR3NHpWbTdGWFJkWURXLVN1OEZuZ1d5SWVRWGRkeXM1U2tvQ2JBQ0R5NGlMbUpqeE9MQTlxQkE2MWs1Vi0tekdmNzFLWFIySVk1VGEtRmRlNVhUSFpwUHA3N3BIU1F4ektuUmJlOHo5ZlRiUQ",
+"CBMimAFBVV95cUxNdXN5R2RscUpWaEExa2hlSXJDWWgwZzQtTjBDY2lvTENINlJIVHJEel95OGdOUkE1aGJGaVF2bWhsT2lJMjl3cDBLenk0MnJiN3ZfMmd5OGdIWWN6QlI1Y3k4Ynp0dGVTelNOelpQQXhfeDUtVTRBTWhuUVZENFBRZHJySjlUSUVMV3FZZ1dvYXpXb2ZYSTZCeQ"
 ],
 "keys": [
 "exclutometlolavontilssemettreencouplepierreyvesbondonnesonavissansdétour",
@@ -56,9 +57,10 @@
 "anagabrielaamatomannequinetépousedelastardufootballmexicainjuliánquiñonesestdécé",
 "onestallésàcransmontana3grandsbrûlésracontentlenfercorpsempiléspeauquipend",
 "à61ansuneséparationetundépartpourlasuissecettechanteuseracontecommentelleestrepa",
-"brigittebardotaprèssabagarreetsesinsultessonderniercompagnonfaitsonmeaculpamaisa"
+"brigittebardotaprèssabagarreetsesinsultessonderniercompagnonfaitsonmeaculpamaisa",
+"flavieflamentrévèlelecoûtfinancierdesaplaintecontrepatrickbruel"
 ],
-"turn": 46,
+"turn": 47,
 "log": [
 [
 "Tiakola",
@@ -109,6 +111,16 @@
 "Flavie Flament",
 "Voici",
 1798538233.9345007
+],
+[
+"Patrick Bruel",
+"Head Topics",
+1798539795.38969
+],
+[
+"Flavie Flament",
+"Head Topics",
+1798539795.38969
 ]
 ],
 "told": [
@@ -146,8 +158,28 @@
 "Flavie Flament",
 "суд / полиция",
 1798537923.9811351
+],
+[
+"Patrick Bruel",
+"суд / полиция",
+1798539795.38969
+],
+[
+"Patrick Bruel",
+"признание",
+1798539795.38969
+],
+[
+"Flavie Flament",
+"суд / полиция",
+1798539795.38969
+],
+[
+"Flavie Flament",
+"признание",
+1798539795.38969
 ]
 ],
 "day": "2026-12-29",
-"sent": 24
+"sent": 25
 }
