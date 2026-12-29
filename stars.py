@@ -19,7 +19,7 @@ import feedparser
 import requests
 import yaml
 
-from bot import UA, entry_time, load_json, save_json, translate_ru
+from bot import UA, entry_time, load_json, save_json, telegram_channel, translate_ru
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 H = 3600
@@ -100,6 +100,22 @@ def fetch(f):
         return f, feedparser.parse(r.content).entries[:40], 200
     except Exception as ex:
         return f, None, type(ex).__name__
+
+
+def telegram_items(cfg, now):
+    """Телеграм-каналы (там дублируют посты из X): только имя из базы + горячее слово."""
+    out = []
+    for t in cfg.get("telegram", []):
+        for p in telegram_channel(t["handle"]):
+            if not p["ts"] or now - p["ts"] > MAX_AGE_H * H:
+                continue
+            a = analyse(cfg, p["title"])
+            if not a or not keep("name", "", *a):
+                continue
+            out.append(dict(uid=p["id"], key=re.sub(r"\W+", "", norm(p["title"]))[:80], title=p["title"],
+                            link=p["link"], src=t["name"] + " (Telegram)", ts=p["ts"], kind="tg",
+                            people=a[0], reasons=a[1], vph=0, views=0))
+    return out
 
 
 def split_source(e, title):
@@ -192,6 +208,7 @@ def run(code, dry):
                 bad.append(f"{f[1] or 'имена'}:{code_}")
             else:
                 items += parse(cfg, f, entries, now)
+    items += telegram_items(cfg, now)
     uids, keys, new = set(st["uids"]), set(st["keys"]), []
     for i in items:
         if i["uid"] in uids or i["key"] in keys:

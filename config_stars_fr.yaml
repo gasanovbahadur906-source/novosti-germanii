@@ -219,3 +219,9 @@ youtube:
   - {name: "Goj'eau", id: UCe4fZ7C_EnevP8N0tN8YZkg, mode: all}
   - {name: "Guesh", id: UCCi2_rs6LA4y_3wnQkAhe0w, mode: all}
   - {name: "Terracid", id: UCdwsAD5AfRkghCh9QNoRCEA, mode: all}
+
+# Публичные Telegram-каналы: дублируют посты из X. Берём, только если есть имя из names и горячее слово.
+telegram:
+  - {name: AlertesInfos, handle: alertesinfos}
+  - {name: Infos Françaises, handle: infosfrancaises}
+  - {name: Téléréalité, handle: telerealite}
