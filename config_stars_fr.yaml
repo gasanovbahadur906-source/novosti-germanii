@@ -159,6 +159,15 @@ hot:
   "деньги": "millions, faillite, dettes, fisc, ruiné, ruinée"
 
 stop:
+  - "episode"
+  - "épisode"
+  - "macron"
+  - "trump"
+  - "poutine"
+  - "prince "
+  - "princesse"
+  - "roi charles"
+  - "enquêtes sauvages"
   - "mort de rire"
   - "météo"
   - "horoscope"

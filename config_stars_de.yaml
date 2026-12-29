@@ -155,6 +155,17 @@ hot:
   "деньги": "enterb, erbe, pleite, insolvenz, schulden, millionen, steuer"
 
 stop:
+  - "110 hannover"
+  - "folge "
+  - "staffel "
+  - "episode"
+  - "ramsay"
+  - "prinz harry"
+  - "prinz william"
+  - "könig charles"
+  - "royal"
+  - "trump"
+  - "putin"
   - "streitkräfte"
   - "horoskop"
   - "rezept"
@@ -209,7 +220,7 @@ youtube:
   - {name: "twenty4tim", id: UCtVqSwmotqlqN4ObXMjANhw, mode: hot}
   - {name: "Jeremy Fragrance", id: UC6dLuMKBIj906bKTsgP3a5Q, mode: hot}
   - {name: "Leeroy will's wissen", id: UCDW1yldFKWrfjrr78aP5Nkw, mode: all}
-  - {name: "Promiflash", id: UCFVY0654zQ6DVFAHspGiOwg, mode: all}
+  - {name: "Promiflash", id: UCFVY0654zQ6DVFAHspGiOwg, mode: hot}
   - {name: "RobBubble", id: UCq880QL0THPePYuGKV7PxZw, mode: all}
   - {name: "Space Frogs", id: UCOY3VWW4NGQAue_rqTBtdhA, mode: hot}
   - {name: "Anni The Duck", id: UC-be6zeJzhz-bnv-PIxCemg, mode: all}

@@ -66,7 +66,8 @@ def keep(kind, mode, people, reasons, vph=0):
         return mode == "all" or bool(reasons) or vph >= RISE_VPH
     if kind == "name":
         return bool(people and reasons)
-    return bool(reasons)       # сайты сплетен и темы: достаточно горячего слова
+    # сайты сплетен и темы: без имени из базы берём только сильный повод
+    return bool(reasons) and (bool(people) or bool(set(reasons) - {"деньги", "свадьба / ребёнок"}))
 
 
 def gnews(cfg, q):
@@ -93,13 +94,13 @@ def feeds_for(cfg, turn):
     return out
 
 
-def fetch(f):
+def fetch(f, lang="de"):
     try:
         if f[0] == "yt":
             r = requests.get(f[3], headers=UA, timeout=20)
             if r.status_code == 200:
                 return f, feedparser.parse(r.content).entries[:40], 200
-            page = yt_page(f[3], time.time())
+            page = yt_page(f[3], time.time(), lang)
             return f, page, "страница" if page is not None else r.status_code
         r = requests.get(f[3], headers=UA, timeout=20)
         if r.status_code != 200:
@@ -205,12 +206,12 @@ def run(code, dry):
     st = load_json(path, {})
     first = not st.get("uids")
     st = {"uids": st.get("uids", []), "keys": st.get("keys", []), "turn": st.get("turn", 0),
-          "log": st.get("log", []), "day": st.get("day", ""), "sent": st.get("sent", 0)}
+          "log": st.get("log", []), "told": st.get("told", []), "day": st.get("day", ""), "sent": st.get("sent", 0)}
     now = time.time()
     fs = feeds_for(cfg, st["turn"])
     items, bad, pages = [], [], 0
     with ThreadPoolExecutor(6) as ex:
-        for f, entries, code_ in ex.map(fetch, fs):
+        for f, entries, code_ in ex.map(lambda f: fetch(f, cfg["hl"]), fs):
             if entries is None:
                 bad.append(f"{f[1] or 'имена'}:{code_}")
             else:
@@ -236,12 +237,22 @@ def run(code, dry):
                 + (3 if i["vph"] >= RISE_VPH else 0))
 
     new.sort(key=score, reverse=True)
+    # об одном человеке по тому же поводу не чаще раза в 8 часов (видео YouTube не режем)
+    st["told"] = [x for x in st["told"] if now - x[2] < 8 * H]
+    told, uniq = {(p, r) for p, r, _ in st["told"]}, []
+    for i in new:
+        pairs = [(p, r) for p in i["people"] for r in i["reasons"]] if i["kind"] != "yt" else []
+        if pairs and any(p in {x for x, _ in told} for p in i["people"]) and all(q in told for q in pairs):
+            continue
+        told.update(pairs)
+        i["pairs"] = pairs
+        uniq.append(i)
     today = time.strftime("%Y-%m-%d", time.gmtime(now))
     if st["day"] != today:
         st["day"], st["sent"] = today, 0
     # первые три круга (все ленты) только запоминает, чтобы не завалить старым
     left = max(0, cfg["max_per_day"] - st["sent"])
-    out = new if dry else [] if first or st["turn"] < 3 else new[: min(cfg["max_per_run"], left)]
+    out = uniq if dry else [] if first or st["turn"] < 3 else uniq[: min(cfg["max_per_run"], left)]
     hour = time.gmtime(now + H).tm_hour
     for i in out:
         text = message(cfg, i, translate_ru(i["title"]), papers(i))
@@ -249,6 +260,7 @@ def run(code, dry):
             print("---\n" + text)
         elif send(token, chat, text, silent=hour < 7):
             st["sent"] += 1
+            st["told"] += [[p, r, now] for p, r in i["pairs"]]
             time.sleep(1.2)
         else:                                  # не ушло: попробуем в следующий раз
             uids.discard(i["uid"])
