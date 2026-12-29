@@ -30,7 +30,8 @@
 "CBMi4wFBVV95cUxNQ0lFZnRXaGtJX0ZsZWR0Vm9zNXZqY1JEVUwyMDF4RzBkRTctV09XR1VVWEpDN0JXQ0xhM0s1NUlMTzhmSEpfYWlVbnoxZnVqbmxXbVZhZ0hhRkNyRFF2THlVUTRubUZIcnIxTVhLMUk5WExsWE1iaXp1U241bXpjSXF0am8wbjJ0bi1PaUtiV0JFT0ZiYUZIOFV0SmpjTFdIblltaFQyeDUzUG90R2lKZllDMnFSaWd5RUtTVmxWajFtRUozcDVzYWdkam5YUUFMOU5icEwzeWdPM2pHVDBFREhOOA",
 "CBMi7gFBVV95cUxNYkMxZlJoNFJrdFNOUHR4d3JSdlJaV29DamhsUTFkS3lsSUVJb0RsTEt1MkpjSnp2TndUcEg1M0lmZDNCM0RxMWJkNWNEdEptWUZGQXZxWlNPZElGSnlLWmVPMkRpLWVmVDVVbWcyYkVWVWZGZElyckNqaVRVaG53MExGeVdWSmtKbTlXTGNtNm9ROTlZTlFwUFM4WFREVDdoZFRvZDBVMmpFOGJpdjktTktaeFZybG1POVE0eFBUblNGNWpkV3NGNUgwQUZQRzJHRWNlMU9zWlZaNVNaUzFpRjZnN2N4REJ4M3J4RTBn",
 "CBMiqAFBVV95cUxNYzMyUFNmWjM4QWR4QTA3VG9DMG1SWnl1dEpvVHRabGUwS2Q5ejdocWh3R1gzV3VvWnFhbjYwTEVTSG5ZRDVxMmZHdUVqa29yMm5ZMzBLQ1BuSVJteGloRDFaYnJGWm9hVGpXak90Wi1hTUJEekhxck1zMVNISWpzS0h4Zl9FOG9udlk4akVHdHBYZktOWkhLb1pPSUF0SUE3di1ZbHF4V3Q",
-"CBMinwFBVV95cUxQdldObnBHZXRMX0dHb3BJaEozTjJEOUZ5TVlDXzRkU3h4TXBrd0NtNkNFMDA4SWVCN0FsdzlyUUN4SFUwR2gtQjdzMFMwNXRiVFJkc3lmdkdua2J5M1AxdnpRaVR5dEEzeEJURjBYdkx3Y3hFWnJ4VEp4WXlOam9SUXYwQ2tSbGJDdWFLc0JaVVEtc21nWmY3cWRSTDBpeHc"
+"CBMinwFBVV95cUxQdldObnBHZXRMX0dHb3BJaEozTjJEOUZ5TVlDXzRkU3h4TXBrd0NtNkNFMDA4SWVCN0FsdzlyUUN4SFUwR2gtQjdzMFMwNXRiVFJkc3lmdkdua2J5M1AxdnpRaVR5dEEzeEJURjBYdkx3Y3hFWnJ4VEp4WXlOam9SUXYwQ2tSbGJDdWFLc0JaVVEtc21nWmY3cWRSTDBpeHc",
+"CBMigAJBVV95cUxQc1I4aWR1RUlsWnA5RlRFZUIwT3VwYjJGM1FuTGYtSlZ4Yk52RkY0TFZpWkNibUhQa0E5M3ZkRm1yWnVsR2MtWTVxVUVBQ1A2dTFRZGpvMWluam9BS1p0Q3VTSGY1Z3FzU0JrenlVRzJoVUtiSTViU2t2dExMOGdNaEFlN2g2Y2xXX1RvU2k2dl9IdnVabVhDOVlYSjlLaVRPQW95S2Q0dExnSEVtdEVIMHdmWnllYVdNSnhnUnR4bk4ySXBYcjFuSUJ5MGdwbnctSjNIMWI2NlE0MFpfV1dNeFAwTUxtajRKRkV3NWNzZVc2UWJHMDZGRHBYZC1wS1Ba"
 ],
 "keys": [
 "sieziehtschlussstrichcoraschumacherwillsohnenterbendochesgibteinproblem",
@@ -63,9 +64,10 @@
 "prinzlouislippenleserenthülltmitdiesemsatzbrachteercharlesanweihnachteninverlege",
 "krebskrankekatykarrenbauerwillsichdiehaareabschneidenletztesmalmitlangemhaar",
 "getrennteweihnachteneindetailverbindetbeckhambrüder",
-"qvcdesignersteffenschrauttrauertseinmannistmit61gestorben"
+"qvcdesignersteffenschrauttrauertseinmannistmit61gestorben",
+"coraschumacherradikalerschlussstrichsiewillihrensohndavidenterben"
 ],
-"turn": 20,
+"turn": 21,
 "log": [
 [
 "Cora Schumacher",
@@ -121,6 +123,11 @@
 "Anika Neuer",
 "Augsburger Allgemeine",
 1798529846.610486
+],
+[
+"Cora Schumacher",
+"News.de",
+1798531722.1916285
 ]
 ],
 "told": [
@@ -128,8 +135,18 @@
 "Anika Neuer",
 "расставание",
 1798529846.610486
+],
+[
+"Cora Schumacher",
+"расставание",
+1798531722.1916285
+],
+[
+"Cora Schumacher",
+"деньги",
+1798531722.1916285
 ]
 ],
 "day": "2026-12-29",
-"sent": 16
+"sent": 17
 }
