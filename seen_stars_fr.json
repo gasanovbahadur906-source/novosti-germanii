@@ -83,7 +83,9 @@
 "yt:video:6jzheaJCugM",
 "yt:video:zdaHmB4Wyss",
 "CBMi3wFBVV95cUxQeUNzdEp5QzN2Rkd4d1NlY3FOQ1kxNFJtbjlpMVNRa1VUUllsWjhvRi1TWTVjMGszVVRNNlh6YUtZa0h5aXRrU000TElZODBkSDlFbDhjdVFTWHkya0NUam0xaWhMall2VW1JaUFCc0RDckNUSUptZW4tZXJZaGVjeGlCUEtmZ3VyWS1vQWxRSFVBRm85Zi1zUk40d2lnRmNLVzZndmJVbDlwSGRvM0VtMXRldDZKdl9QemVDcl9GMF9faGNuMVZrTnpGcjVQYU1ncDc0d0xhRXhRWUtMWWdV",
-"CBMi8gFBVV95cUxOM0RSaWRtYjlBU1RaZWFmQ21ENldNZEZKWC1NZ1ZVZkFETmN2T0xEVDJyRmFuSDR1QmlxbFFNTEsyUFZqaGxfQVZ6N2YwakJSeFRHNzhsOFM4Z1Q0UTlMSHMxdkVqajdxQXhaU1F2THE0V25Jd1ZCbVhqZDFUc2thdm9McXFndmdDS01IaVhaRkNPMlNxa0E5TVlyTlJtZnpwQklFSEJDekwtbWlGYWtXTHVXMHlfWjd3Nld1OGVfODRfbUtsWUF3bjFZOE9iRE1LOGp3RlBKbFp0RnE4X1NCamtqZ2xYeDRsSkl4aGVsNXhSUQ"
+"CBMi8gFBVV95cUxOM0RSaWRtYjlBU1RaZWFmQ21ENldNZEZKWC1NZ1ZVZkFETmN2T0xEVDJyRmFuSDR1QmlxbFFNTEsyUFZqaGxfQVZ6N2YwakJSeFRHNzhsOFM4Z1Q0UTlMSHMxdkVqajdxQXhaU1F2THE0V25Jd1ZCbVhqZDFUc2thdm9McXFndmdDS01IaVhaRkNPMlNxa0E5TVlyTlJtZnpwQklFSEJDekwtbWlGYWtXTHVXMHlfWjd3Nld1OGVfODRfbUtsWUF3bjFZOE9iRE1LOGp3RlBKbFp0RnE4X1NCamtqZ2xYeDRsSkl4aGVsNXhSUQ",
+"CBMivwFBVV95cUxNMGw2TzAxZThOR0c4ZmY3eFdNSkN2ODJoMkNQRXVsMmJqSklUbjJvRjRpTS15ckRMa25YUWxZcDFnRUZ4ZHlJZmQ0Z2RIYkZrWmpabS1HdGVmT2pudEM3Szc2RWxHTFlYMjFWV2xtanNLOHhXdDF4OEhzOFFqQkhuOC1SRmROMWRpb1d6bWo1blc4aHdrYlgtUGN6bjRwLTZMbWtJVTEtNEJ3NUV0bUhTMXB6TE51aDI5bXNEbmtTSQ",
+"CBMi0gFBVV95cUxNaF9BYkZ4SDhfTzFaQzczd2NyRF9XclVKS3pwSldkOFBFUEctYTVCcnRzM01MZlFBTDFlYW5ab2wxWURld1VDVC12Ym4zQnk3V1FFR3FuTnhsak83XzhpMTUwVnphZy1QZDBBcUZIa1B2WVk2ODQ1NmpXbEo5WHZSRTM1SUhzclVsRkJUNU1JV1lIbTFfRU1oV1pXZWRqX1g4THYzaWVhODJ4UEpBOGpHQVN3dUYwVUZyZjNGQWMwZm40RUVkaXpCb0ljanBPSkpUaVE"
 ],
 "keys": [
 "exclutometlolavontilssemettreencouplepierreyvesbondonnesonavissansdétour",
@@ -168,9 +170,11 @@
 "brunolemairelancienministredeléconomiebalancetoutsxemanigancesettrahisons",
 "jexpliquecubaàsardocheavecstarwarstuespalpatine",
 "ilmarchaitbizarrementvictoriamehaultinquièteelleseconfiesurunproblèmedesantédeso",
-"disparitiondelukaenallemagnelesconclusionsinquiétantesdelapoliceaprèsdenouvelles"
+"disparitiondelukaenallemagnelesconclusionsinquiétantesdelapoliceaprèsdenouvelles",
+"neufmoisaprèsleurclashboobarelanceolietsapropositiondivisedéjàlesinternautes",
+"murielrobindésormaisjedonnebeaucoupsesconfidencessurlargentavantsondernierspecta"
 ],
-"turn": 177,
+"turn": 178,
 "log": [
 [
 "Patrick Bruel",
@@ -196,6 +200,11 @@
 "Céline Dion",
 "Grazia",
 1798575417.2966714
+],
+[
+"Booba",
+"Rap2France",
+1798580662.3318167
 ]
 ],
 "told": [
@@ -233,8 +242,13 @@
 "Céline Dion",
 "смерть / здоровье",
 1798575417.2966714
+],
+[
+"Booba",
+"ссора",
+1798580662.3318167
 ]
 ],
 "day": "2026-12-29",
-"sent": 79
+"sent": 81
 }
