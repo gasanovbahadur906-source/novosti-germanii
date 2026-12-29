@@ -1,0 +1,221 @@
+# ⭐ Радар звёзд и блогеров: ФРАНЦИЯ
+# Добавить человека: новая строка в names. Добавить канал YouTube: строка в youtube.
+# mode: all = каждое новое видео; hot = только видео со словами скандала или быстрым разгоном
+country: ФРАНЦИЯ
+flag: "🇫🇷"
+hl: fr
+gl: FR
+max_per_run: 6
+max_per_day: 40
+
+names:
+  - "Terracid"
+  - "Laink"
+  - "Manon Marsault"
+  - "Ayem Nour"
+  - "Rudy Koeppel"
+  - "Squeezie"
+  - "Inoxtag"
+  - "Michou"
+  - "Mastu"
+  - "Anyme"
+  - "AmineMaTue"
+  - "Amixem"
+  - "Mcfly et Carlito"
+  - "Tibo InShape"
+  - "Juju Fitcats"
+  - "Nasdas"
+  - "Léna Situations"
+  - "Gotaga"
+  - "Kameto"
+  - "Byilhan"
+  - "Joyca"
+  - "Cyprien"
+  - "Norman Thavaud"
+  - "Natoo"
+  - "EnjoyPhoenix"
+  - "Seb la Frite"
+  - "Domingo"
+  - "Locklear"
+  - "Le Bouseuh"
+  - "RebeuDeter"
+  - "ZeratoR"
+  - "Doigby"
+  - "Sardoche"
+  - "Dofla"
+  - "MaxEstLa"
+  - "Sulivan Gwed"
+  - "Sally"
+  - "Just Riadh"
+  - "Paola Locatelli"
+  - "Bilal Hassani"
+  - "Dylan Thiry"
+  - "Aqababe"
+  - "Sam Zirah"
+  - "Jeremstar"
+  - "Magali Berdah"
+  - "Cyril Hanouna"
+  - "Guillaume Pley"
+  - "Booba"
+  - "Gims"
+  - "Aya Nakamura"
+  - "Jul"
+  - "SCH"
+  - "Ninho"
+  - "Rohff"
+  - "La Fouine"
+  - "Kaaris"
+  - "Gazo"
+  - "Tiakola"
+  - "Werenoi"
+  - "Theodora"
+  - "Nabilla"
+  - "Thomas Vergara"
+  - "Julien Tanti"
+  - "Manon Tanti"
+  - "Maeva Ghennam"
+  - "Milla Jasmine"
+  - "Carla Moreau"
+  - "Kevin Guedj"
+  - "Jessica Thivenin"
+  - "Thibault Garcia"
+  - "Giuseppa"
+  - "Paga"
+  - "Julien Bert"
+  - "Hilona Gos"
+  - "Laura Lempika"
+  - "Nikola Lozina"
+  - "Benjamin Samat"
+  - "Greg Yega"
+  - "Caroline Receveur"
+  - "Jazz Correia"
+  - "Laurent Correia"
+  - "Astrid Nelsia"
+  - "Mayadorable"
+  - "Vivian Grimigni"
+  - "Nathanya Sion"
+  - "Patrick Bruel"
+  - "Flavie Flament"
+  - "Céline Dion"
+  - "Vanessa Paradis"
+  - "Samuel Benchetrit"
+  - "Iris Mittenaere"
+  - "Vitaa"
+  - "Slimane"
+  - "Louane"
+  - "Santa"
+  - "Matt Pokora"
+  - "Christina Milian"
+  - "Kendji Girac"
+  - "Johnny Hallyday"
+  - "Laeticia Hallyday"
+  - "David Hallyday"
+  - "Laura Smet"
+  - "Gérard Depardieu"
+  - "Marion Cotillard"
+  - "Guillaume Canet"
+  - "Omar Sy"
+  - "Jamel Debbouze"
+  - "Dany Boon"
+  - "Gad Elmaleh"
+  - "Pierre Palmade"
+  - "Karine Le Marchand"
+  - "Stéphane Plaza"
+  - "Nikos Aliagas"
+  - "Michael Goldman"
+  - "Mosimann"
+  - "Ester Expósito"
+
+# сайты сплетен: берём только новости со словами из hot
+sites:
+  - "purepeople.com"
+  - "voici.fr"
+  - "public.fr"
+  - "closermag.fr"
+  - "gala.fr"
+  - "purebreak.com"
+  - "vl-media.fr"
+  - "dexerto.fr"
+  - "booska-p.com"
+  - "officielles.fr"
+
+topics:
+  - "Star Academy"
+  - "influenceur polémique"
+  - "influenceuse rupture"
+  - "télé-réalité clash"
+  - "streamer Twitch polémique"
+  - "youtubeur accusé"
+
+hot:
+  "расставание": "rupture, séparation, séparé, séparés, divorce, c'est fini, se quittent, célibataire"
+  "измена": "infidélité, infidèle, trompé, trompée, trompe, tromperie, adultère, trahison, trahi"
+  "суд / полиция": "garde à vue, procès, plainte, condamné, condamnée, mis en examen, mise en examen, police, prison, tribunal, enquête, escroquerie, perquisition, justice, arrêté"
+  "ссора": "clash, tacle, recadre, règlement de comptes, règle ses comptes, s'excuse, s'en prend, attaque, dispute, tension, tensions, répond cash, insulte, accuse"
+  "скандал": "scandale, polémique, bad buzz, accusé, accusée, accusations, banni, viré, exclu, éliminé, choqué, indignation, humilié, malaise"
+  "признание": "révèle, se confie, confidence, brise le silence, sort du silence, en larmes, aveu, avoue, balance, vérité"
+  "свадьба / ребёнок": "enceinte, bébé, mariage, fiancé, fiancée, fiançailles, nouveau couple, officialise, en couple, a accouché"
+  "смерть / здоровье": "mort de, décès, décédé, décédée, hospitalisé, hospitalisée, accident, cancer, malaise cardiaque"
+  "деньги": "millions, faillite, dettes, fisc, ruiné, ruinée"
+
+stop:
+  - "mort de rire"
+  - "météo"
+  - "horoscope"
+  - "recette"
+  - "bon plan"
+  - "promo"
+  - "soldes"
+  - "ligue 1"
+  - "mercato"
+  - "classement"
+  - "composition"
+  - "météo"
+  - "loto"
+  - "mots fléchés"
+  - "programme tv"
+  - "à quelle heure"
+  - "streaming :"
+
+youtube:
+  - {name: "Squeezie", id: UCWeg2Pkate69NFdBeuRFTAw, mode: all}
+  - {name: "Inoxtag", id: UCL9aTJb0ur4sovxcppAopEw, mode: all}
+  - {name: "Inoxtag 2.0", id: UCo6Z9cEI8Hf3nyrLUfDITtA, mode: hot}
+  - {name: "Michou", id: UCo3i0nUzZjjLuM7VjAVz4zA, mode: all}
+  - {name: "MichouOff", id: UCOdKaYgvLlPuinUJ1z5Gm2g, mode: hot}
+  - {name: "Mastu", id: UCAhaFPP6v3WCfK5Tjao0B7A, mode: all}
+  - {name: "Anyme023", id: UC2o7YGiwc9ImZtL7mtoqm8w, mode: all}
+  - {name: "Anyme TV", id: UCGfI2yGzrs45oQjL8FnOhjg, mode: hot}
+  - {name: "AmineMaTue", id: UCNigJTVnMU8F3n08pYz0UYw, mode: all}
+  - {name: "Amixem", id: UCgvqvBoSHB1ctlyyhoHrGwQ, mode: all}
+  - {name: "Mcfly et Carlito", id: UCDPK_MTu3uTUFJXRVcTJcEw, mode: all}
+  - {name: "Tibo InShape", id: UCpWaR3gNAQGsX48cIlQC0qw, mode: hot}
+  - {name: "Team Nasdas", id: UC-2sU9mpGUd1t6O2OG2paVA, mode: all}
+  - {name: "Léna Situations", id: UCDkl5M0WVaddTWE4rr2cSeA, mode: all}
+  - {name: "HugoDécrypte", id: UCAcAnMF0OrCtUep3Y4M-ZPw, mode: hot}
+  - {name: "Kameto", id: UC-bQgl7oy_rEk05rNWYXafA, mode: hot}
+  - {name: "Byilhan", id: UCqnlB4GE3EyQcgcth3FTKhQ, mode: all}
+  - {name: "Joyca", id: UCow2IGnug1l3Xazkrc5jM_Q, mode: all}
+  - {name: "Cyprien", id: UCyWqModMQlbIo8274Wh_ZsQ, mode: all}
+  - {name: "Seb", id: UCK3inMNRNAVUleEbpDU1k2g, mode: all}
+  - {name: "Sam Zirah", id: UC_z1oN2V5Im7o5YMY5pfRrA, mode: all}
+  - {name: "Jeremstar", id: UCUhzeesAJ4ZKXlgR1QELkCA, mode: all}
+  - {name: "TPMP", id: UCMRJqoSRIaakAJUJK104Z8Q, mode: hot}
+  - {name: "Cyril Hanouna", id: UCNm3zbDvaWJAS9VA7dIlHKQ, mode: hot}
+  - {name: "Le Raptor", id: UC_i-uMpN1lEyuoUGDq-dajQ, mode: all}
+  - {name: "MaxEstLa", id: UCsk9XguwTfgbenCZ4AlIcYQ, mode: all}
+  - {name: "Carminator", id: UCFwHronrvO5k4Iyp4jm4sxw, mode: all}
+  - {name: "Sulivan Gwed", id: UC-FWBPu6Aa4Vi24Ej6Awj6Q, mode: all}
+  - {name: "Mayadorable", id: UCJFBmrpBmGnpI0OOV0IbxNQ, mode: all}
+  - {name: "Star Academy Officiel", id: UCuqr0DrDS998pTPtJWPmP0w, mode: hot}
+  - {name: "Kaatsup", id: UCoetxEkAQbHlXBv2toas_1A, mode: hot}
+  - {name: "Legend (Guillaume Pley)", id: UCIh7PDUAP226Pa_NtjN9Jqw, mode: all}
+  - {name: "Konbini", id: UCHQda5vLxrH0Ff0I0kMq4zw, mode: hot}
+  # похожие каналы-конкуренты: видно, о чём снимают прямо сейчас
+  - {name: "Rudy Koeppel", id: UC9Uplt-0JBGaiIwAQ3TXQyA, mode: all}
+  - {name: "BastosTV", id: UCsvzD2D8_1gq7kCm_zl0LMQ, mode: all}
+  - {name: "NaStories26", id: UC3-dDpjBFurEUTSRoGBKI2Q, mode: hot}
+  - {name: "SLAPP GAMING", id: UCJMlD8ty-g1KW8-vCpqXJCQ, mode: all}
+  - {name: "Goj'eau", id: UCe4fZ7C_EnevP8N0tN8YZkg, mode: all}
+  - {name: "Guesh", id: UCCi2_rs6LA4y_3wnQkAhe0w, mode: all}
+  - {name: "Terracid", id: UCdwsAD5AfRkghCh9QNoRCEA, mode: all}

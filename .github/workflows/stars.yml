@@ -1,0 +1,54 @@
+name: Zvezdy DE FR
+
+# Радар звёзд: отдельно от «Novosti Germanii». Проверка каждые 5 минут, сам перезапускается.
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: stars
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Радар звёзд (каждые 5 минут)
+        env:
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+          TG_TOKEN_STARS_DE: ${{ secrets.TG_TOKEN_STARS_DE }}
+          TG_TOKEN_STARS_FR: ${{ secrets.TG_TOKEN_STARS_FR }}
+          TG_CHAT_STARS_DE: ${{ secrets.TG_CHAT_STARS_DE }}
+          TG_CHAT_STARS_FR: ${{ secrets.TG_CHAT_STARS_FR }}
+        run: |
+          git config user.name "stars-radar"
+          git config user.email "stars@users.noreply.github.com"
+          end=$((SECONDS + 19800))
+          while [ $SECONDS -lt $end ]; do
+            git pull --rebase -q || true
+            python stars.py || echo "ошибка проверки, продолжаю"
+            git add seen_stars_de.json 2>/dev/null || true
+            git add seen_stars_fr.json 2>/dev/null || true
+            if ! git diff --cached --quiet; then
+              git commit -m "stars seen" -q
+              git pull --rebase -q || true
+              git push -q || true
+            fi
+            sleep 300
+          done
+      - name: Перезапуск
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run stars.yml --ref main -R "$GITHUB_REPOSITORY"

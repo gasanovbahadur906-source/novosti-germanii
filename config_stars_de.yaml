@@ -1,0 +1,236 @@
+# ⭐ Радар звёзд и блогеров: ГЕРМАНИЯ
+# Добавить человека: новая строка в names. Добавить канал YouTube: строка в youtube.
+# mode: all = каждое новое видео; hot = только видео со словами скандала или быстрым разгоном
+country: ГЕРМАНИЯ
+flag: "🇩🇪"
+hl: de
+gl: DE
+max_per_run: 6
+max_per_day: 40
+
+names:
+  - "Leyla Lahouar"
+  - "Samira Yavuz"
+  - "Serkan Yavuz"
+  - "Anika Neuer"
+  - "MontanaBlack"
+  - "Trymacs"
+  - "Papaplatte"
+  - "Knossi"
+  - "BastiGHG"
+  - "EliasN97"
+  - "Rewinside"
+  - "Gronkh"
+  - "Elotrix"
+  - "HandOfBlood"
+  - "Unge"
+  - "Rezo"
+  - "MckyTV"
+  - "LetsHugo"
+  - "Reved"
+  - "Inscope21"
+  - "HoneyPuu"
+  - "Qoqsik"
+  - "Tanzverbot"
+  - "iCrimax"
+  - "KuchenTV"
+  - "AnniTheDuck"
+  - "Rob Bubble"
+  - "Sidney Eweka"
+  - "Fritz Meinecke"
+  - "Julien Bam"
+  - "Bibi Claßen"
+  - "Julian Claßen"
+  - "Dagi Bee"
+  - "Shirin David"
+  - "Katja Krasavice"
+  - "Loredana"
+  - "Kayla Shyx"
+  - "twenty4tim"
+  - "Younes Zarou"
+  - "Pamela Reif"
+  - "Simon Desue"
+  - "ApoRed"
+  - "Jeremy Fragrance"
+  - "Farina Opoku"
+  - "DJ Jeezy"
+  - "Ischtar Isik"
+  - "Sami Slimani"
+  - "Leon Machère"
+  - "Arda Saatçi"
+  - "Bushido"
+  - "Anna-Maria Ferchichi"
+  - "Capital Bra"
+  - "Haftbefehl"
+  - "Fler"
+  - "Manuellsen"
+  - "Silla"
+  - "Massiv"
+  - "Sinan-G"
+  - "Kollegah"
+  - "Apache 207"
+  - "Ski Aggu"
+  - "Ikkimel"
+  - "Luciano"
+  - "Samra"
+  - "Dieter Bohlen"
+  - "Pietro Lombardi"
+  - "Sarah Engels"
+  - "Laura Maria Rypa"
+  - "Oliver Pocher"
+  - "Amira Aly"
+  - "Christian Düren"
+  - "Cathy Hummels"
+  - "Verona Pooth"
+  - "Heidi Klum"
+  - "Leni Klum"
+  - "Bill Kaulitz"
+  - "Tom Kaulitz"
+  - "Helene Fischer"
+  - "Gil Ofarim"
+  - "Christian Ulmen"
+  - "Collien Fernandes"
+  - "Boris Becker"
+  - "Cora Schumacher"
+  - "Michael Wendler"
+  - "Laura Müller"
+  - "Silvia Wollny"
+  - "Daniela Katzenberger"
+  - "Carmen Geiss"
+  - "Robert Geiss"
+  - "Davina Geiss"
+  - "Shania Geiss"
+  - "Yeliz Koc"
+  - "Kader Loth"
+  - "Micaela Schäfer"
+  - "Matthias Reim"
+  - "Andrea Berg"
+  - "Stefan Raab"
+  - "Joko Winterscheidt"
+  - "Klaas Heufer-Umlauf"
+  - "Jan Böhmermann"
+  - "Til Schweiger"
+  - "Sylvie Meis"
+  - "Lena Meyer-Landrut"
+  - "Mark Forster"
+  - "Wincent Weiss"
+  - "Kim Virginia"
+  - "Nikola Glumac"
+  - "Gerda Lewis"
+  - "Iris Klein"
+  - "Danni Büchner"
+  - "Désirée Nick"
+  - "Olivia Jones"
+
+# сайты сплетен: берём только новости со словами из hot
+sites:
+  - "promiflash.de"
+  - "promipool.de"
+  - "vip.de"
+  - "bunte.de"
+  - "gala.de"
+  - "viply.de"
+  - "raptastisch.net"
+  - "hiphop.de"
+  - "comicschau.de"
+  - "dexerto.de"
+
+topics:
+  - "Influencer Trennung"
+  - "Influencer Skandal"
+  - "Streamer Twitch Streit"
+  - "YouTuber Vorwürfe"
+  - "Dschungelcamp"
+  - "Reality-Star"
+
+hot:
+  "расставание": "trennung, getrennt, liebes-aus, ehe-aus, scheidung, schluss, zieht aus, noch-ehe"
+  "измена": "fremdgeh, fremdgegangen, betrogen, untreue, affäre, seitensprung, fremdknutsch"
+  "суд / полиция": "gericht, urteil, anklage, anzeige, ermittl, festnahme, festgenommen, verhaftet, polizei, razzia, prozess, haftstrafe, betrug, strafbefehl, klage"
+  "ссора": "streit, beef, zoff, attackiert, beleidigt, rechnet ab, abrechnung, ansage, kontert, schießt gegen, stichelt, disst, eskaliert, rastet aus, krach"
+  "скандал": "skandal, eklat, vorwürfe, vorwurf, shitstorm, empörung, wirbel, peinlich, gebannt, gesperrt, rauswurf, gefeuert, entlarvt, fake"
+  "признание": "geständnis, gesteht, beichtet, beichte, bricht schweigen, bricht sein schweigen, bricht ihr schweigen, packt aus, enthüllt, statement, unter tränen, tränen"
+  "свадьба / ребёнок": "schwanger, verlobt, verlobung, hochzeit, geheiratet, baby, neue freundin, neuer freund, ex zurück, liebes-comeback, frisch verliebt"
+  "смерть / здоровье": "gestorben, verstorben, verstirbt, krankenhaus, klinik, notoperation, krebs, unfall, zusammenbruch"
+  "деньги": "enterb, erbe, pleite, insolvenz, schulden, millionen, steuer"
+
+stop:
+  - "streitkräfte"
+  - "horoskop"
+  - "rezept"
+  - "angebot"
+  - "gutschein"
+  - "schnäppchen"
+  - "bundesliga"
+  - "transfermarkt"
+  - "aufstellung"
+  - "tabelle"
+  - "spielplan"
+  - "wetter"
+  - "sendetermine"
+  - "lotto"
+  - "kreuzworträtsel"
+  - "im tv sehen"
+  - "stream legal"
+
+youtube:
+  - {name: "MontanaBlack (Die Crew)", id: UCSfMSePxSvUG8bGAhqzLUVw, mode: all}
+  - {name: "MontanaBlack (Richtiger Kevin)", id: UCo6utge9KpJI61gXe7ngUJQ, mode: all}
+  - {name: "KuchenTV", id: UCr78AIw8O_HGs2jMUAGEp_g, mode: all}
+  - {name: "KuchenTV Uncut", id: UCNiXdX4GTsg2bd2nmGDLvNg, mode: all}
+  - {name: "EliasN97", id: UCW6SLCuRXuUFWbQH563D0Hw, mode: all}
+  - {name: "Eligella", id: UChhbR4PloyFZPhyW4iVNuEQ, mode: hot}
+  - {name: "Trymacs", id: UC6Gc4KQ1ueDnh8x7plaAD3w, mode: all}
+  - {name: "TryReact", id: UC267Hlq_ACFuWzZYfazrDGQ, mode: hot}
+  - {name: "Papaplatte", id: UCDmbhGe7-wC1a55l5ZYAZJw, mode: all}
+  - {name: "Knossi", id: UCtckLvYloMnsey8E5qTwWwA, mode: all}
+  - {name: "LetsHugo", id: UCGrEhW-D986zSjijnnhq5hg, mode: all}
+  - {name: "LetsHugo Live", id: UCVS_nTldKZRF86bvidnjiwA, mode: hot}
+  - {name: "Reved", id: UC2EKkc5krBCtafHrRpQ4-xQ, mode: all}
+  - {name: "Rezo", id: UCLCb_YDL9XfSYsWpS5xrO5Q, mode: all}
+  - {name: "Julien Bam", id: UCTXeJ33DzXI2veQpKfrvaYw, mode: all}
+  - {name: "unsympathischTV", id: UC-4Tzd5lIRU7lcv7_5OO01Q, mode: all}
+  - {name: "inscope21", id: UCXDi1F7Q-cJQ4mGGavtfYRQ, mode: all}
+  - {name: "Fritz Meinecke", id: UCSyAFJ6cmgYabA0RfPCNuzA, mode: hot}
+  - {name: "HandOfUncut", id: UCCJ-NJtqLQRxuaxHZA9q6zg, mode: hot}
+  - {name: "Simon Desue", id: UCrDAFagvWYuScZMzqs-OslA, mode: all}
+  - {name: "ApoRed", id: UC3jv2yNiKPOZoWLLflNOzvg, mode: all}
+  - {name: "Manuellsen", id: UCTDTPAm7hgy25Xklg9Yf7eQ, mode: all}
+  - {name: "Bloqcast Manuellsen", id: UCqRMBfV-F6Ky8OQIvbeeUvQ, mode: all}
+  - {name: "MckyTV", id: UCcJ4rrp5yhrTttlAkZ8YQeg, mode: hot}
+  - {name: "iCrimax", id: UCaR5mgH9aZkswPQtjZ4DktA, mode: all}
+  - {name: "Tanzverbot", id: UCIJVLrH-MMibXoLkAXU67rw, mode: all}
+  - {name: "Dekarldent", id: UCbkFiLRzg8S0iyXgHnAjfdQ, mode: all}
+  - {name: "Sinan-G", id: UCDfwIYlbPIAMyJpPbAl2AJQ, mode: all}
+  - {name: "Sidney Eweka", id: UCZT5lsEOYARvyvmrtJ4WAwA, mode: all}
+  - {name: "Rohat", id: UCrKradtnl9SpZM3fJzjCTKA, mode: hot}
+  - {name: "Shirin David", id: UC5ZkRnYd3__WBBGnAnWO9Cg, mode: all}
+  - {name: "Katja Krasavice", id: UCHo7brkmtAkO951G9jqzAdg, mode: all}
+  - {name: "twenty4tim", id: UCtVqSwmotqlqN4ObXMjANhw, mode: hot}
+  - {name: "Jeremy Fragrance", id: UC6dLuMKBIj906bKTsgP3a5Q, mode: hot}
+  - {name: "Leeroy will's wissen", id: UCDW1yldFKWrfjrr78aP5Nkw, mode: all}
+  - {name: "Promiflash", id: UCFVY0654zQ6DVFAHspGiOwg, mode: all}
+  - {name: "RobBubble", id: UCq880QL0THPePYuGKV7PxZw, mode: all}
+  - {name: "Space Frogs", id: UCOY3VWW4NGQAue_rqTBtdhA, mode: hot}
+  - {name: "Anni The Duck", id: UC-be6zeJzhz-bnv-PIxCemg, mode: all}
+  - {name: "Dagi Bee", id: UCpZ_DI-ZugwMzXcqccaTVsg, mode: all}
+  - {name: "Julia Beautx", id: UCG0E3naN7D-bgldOJvGHbtg, mode: all}
+  - {name: "Alicia Joe", id: UCUJueAUOgylAOq5SsFp6NyQ, mode: hot}
+  - {name: "Marvin Review-G", id: UCFt70u2MFeTju6sXbQ0OaUQ, mode: all}
+  - {name: "Marvin Wildhage", id: UCh24_9600fCJemez4RgoOmw, mode: all}
+  - {name: "mexposed", id: UCDiAzkDf6pJBEemjl05XE7A, mode: all}
+  - {name: "Kaulitz Hills TV", id: UC5hlF7NggJhC_Bg-8s6qPdQ, mode: all}
+  - {name: "Die Wollnys", id: UCKAPKTqG_I5MxDqjuVkvJRg, mode: hot}
+  - {name: "Pietro Lombardi", id: UCmBSFuZcd7bv27pvRzkfLpA, mode: all}
+  - {name: "Bushido", id: UCMHWpfahk3Kt8Us28Jg51nw, mode: hot}
+  - {name: "Silla", id: UCeIIXAGbOAhPi77uiAJO2oQ, mode: all}
+  - {name: "Dom Wolf", id: UCIqXUh0Bz6ZbLmoc35H_F3A, mode: hot}
+  - {name: "Kayla Shyx", id: UC1GSWeLsWRIpr39_jCBteSA, mode: all}
+  - {name: "RTL Exclusiv", id: UCHwI5pd_sYD8SMnpHb7TSuA, mode: hot}
+  - {name: "Irgendwas mit Culture", id: UCTrStKSKDepvnZy-KP1IvWA, mode: all}
+  - {name: "unge", id: UCT2kGKUWtH4Z69N3cs4VQBg, mode: all}
+  - {name: "BastiGHG", id: UCgZpwegd4AdDlZNrIamIgRw, mode: hot}
+  - {name: "Rewinside", id: UC2Yo5HbL-A7uoYvcl7pl7Jg, mode: hot}
+  - {name: "HoneyPuu", id: UC6lv714giE5fvmlUhS3d9gg, mode: hot}
+  # похожие каналы-конкуренты: видно, о чём снимают прямо сейчас
+  - {name: "Dennys Trash Highlights", id: UCfRbjxCamFh3NTXcY3-6FRQ, mode: all}
