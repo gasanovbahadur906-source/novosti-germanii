@@ -18,6 +18,8 @@ import feedparser
 import requests
 import yaml
 
+from yt_page import yt_page
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 SEEN_FILE = os.path.join(HERE, "seen.json")
 CHANNELS_FILE = os.path.join(HERE, "yt_channels.json")
@@ -88,14 +90,24 @@ def collect(cfg):
     save_json(CHANNELS_FILE, cache)
 
     now = time.time()
+    yt_n = yt_ok = 0
     for name, url, filt, icon in feeds:
         try:
             r = requests.get(url, headers=UA, timeout=25)
-            fp = feedparser.parse(r.content)
+            if icon == "▶️" and r.status_code != 200:
+                # лента YouTube не отвечает: читаем страницу канала, половину каналов за круг
+                yt_n += 1
+                if (yt_n + int(now // 240)) % 2:
+                    continue
+                entries = yt_page(url, now)
+                yt_ok += entries is not None
+                entries = entries or []
+            else:
+                entries = feedparser.parse(r.content).entries
         except Exception as ex:
             print("feed fail", name, ex)
             continue
-        for e in fp.entries[:40]:
+        for e in entries[:40]:
             title = html.unescape(e.get("title", "")).strip()
             link = e.get("link", "")
             summary = re.sub("<[^>]+>", " ", html.unescape(e.get("summary", "")))
@@ -110,6 +122,8 @@ def collect(cfg):
             key = re.sub(r"\W+", "", title.lower())[:80]
             items.append(dict(uid=uid, key=key, title=title, link=link, src=name,
                               icon=icon, ts=ts or now, hits=hits))
+    if yt_n:
+        print(f"лента YouTube не отвечает у {yt_n} каналов, прочитано страниц: {yt_ok}")
     for t in cfg.get("telegram", []):
         for p in telegram_channel(t["handle"]):
             if p["ts"] and now - p["ts"] > MAX_AGE_H * 3600:
