@@ -33,7 +33,9 @@
 "CBMinwFBVV95cUxQdldObnBHZXRMX0dHb3BJaEozTjJEOUZ5TVlDXzRkU3h4TXBrd0NtNkNFMDA4SWVCN0FsdzlyUUN4SFUwR2gtQjdzMFMwNXRiVFJkc3lmdkdua2J5M1AxdnpRaVR5dEEzeEJURjBYdkx3Y3hFWnJ4VEp4WXlOam9SUXYwQ2tSbGJDdWFLc0JaVVEtc21nWmY3cWRSTDBpeHc",
 "CBMigAJBVV95cUxQc1I4aWR1RUlsWnA5RlRFZUIwT3VwYjJGM1FuTGYtSlZ4Yk52RkY0TFZpWkNibUhQa0E5M3ZkRm1yWnVsR2MtWTVxVUVBQ1A2dTFRZGpvMWluam9BS1p0Q3VTSGY1Z3FzU0JrenlVRzJoVUtiSTViU2t2dExMOGdNaEFlN2g2Y2xXX1RvU2k2dl9IdnVabVhDOVlYSjlLaVRPQW95S2Q0dExnSEVtdEVIMHdmWnllYVdNSnhnUnR4bk4ySXBYcjFuSUJ5MGdwbnctSjNIMWI2NlE0MFpfV1dNeFAwTUxtajRKRkV3NWNzZVc2UWJHMDZGRHBYZC1wS1Ba",
 "CBMijAFBVV95cUxQNXZZRGJBMmp0N1g1dTRIdWZNQVpHQk9XamNkN0NMNGYwVWp6ODM4bEx2YmU0aEZNYm5mREtyWWRWU3J5aTdlYkNYTVM1anJJRS03Y1EzdW1qUDllM0w0eVRaeEZKam9kcmlsZ3hxU2NzV2hrZDRySUpEclJ6VWVxNzE2LVVVRUNVbXFzTw",
-"CBMigwFBVV95cUxOWXV2ZDg5RE14dWZycmFXNHRWSHB2WHhidldCWkJpUjJkUG5RZjBuci1kbkU5UDBTVGJCVVBoRlhqandaWTBmTk8zZ1YzVENNQzRodlRTWThaMVhLUjNhOFRJRkhvaHdPRFVDNWpwbVRaQjl4OXdKLWVMRkJBckI3dl9GVQ"
+"CBMigwFBVV95cUxOWXV2ZDg5RE14dWZycmFXNHRWSHB2WHhidldCWkJpUjJkUG5RZjBuci1kbkU5UDBTVGJCVVBoRlhqandaWTBmTk8zZ1YzVENNQzRodlRTWThaMVhLUjNhOFRJRkhvaHdPRFVDNWpwbVRaQjl4OXdKLWVMRkJBckI3dl9GVQ",
+"CBMirAFBVV95cUxQS2dfenRBWi1ZYl8zeW9TdEw0ZlBmWUstbk05d09ZQ1FqbENzOVpSSVU1WlpvX2RsQnhYc2FOZnRtT0JXdlJmeGJtTUhId3AtWDMwbnhwZ1BYbFZKWHRyOE1icm1ESWFlSHN3SUFOa25PZ3ZnQzdTdlFKZGVpSld4bmdEaWd5MUZRZUMwYzllVFJPbEY3RTVxUVM2R0I3WkhEQjEyRGdTdjlNOU1a",
+"CBMimgFBVV95cUxOb0piV0trbXdXLWNmaXJUeUFwaUhGUW4zQXpkeDZhc1o3X2lnb0hnbDFBa3BwWVVyVVBUVkVUWUJyNmxvU0k0UUI1TkVBaHJQaFdKbS1vcGIwRmt6NElUanJ0Rm1kLVVIUnlOTDRUN1FpbHVReWdGX2NtbTlXa3JfRTMwTERKVEZpTURIb21VZmVuV1FJZUhwazNn"
 ],
 "keys": [
 "sieziehtschlussstrichcoraschumacherwillsohnenterbendochesgibteinproblem",
@@ -69,9 +71,11 @@
 "qvcdesignersteffenschrauttrauertseinmannistmit61gestorben",
 "coraschumacherradikalerschlussstrichsiewillihrensohndavidenterben",
 "coraschumacherenterbtihrensohndavid",
-"coraschumachersiewillihrensohndavidenterben"
+"coraschumachersiewillihrensohndavidenterben",
+"coraschumacherabrechnungsiewillihrensohndavidenterben",
+"sarahengelsbrichtschweigendarumzogsiesichprivatzurück"
 ],
-"turn": 24,
+"turn": 25,
 "log": [
 [
 "Cora Schumacher",
@@ -142,6 +146,16 @@
 "Cora Schumacher",
 "Viply",
 1798532341.8730714
+],
+[
+"Sarah Engels",
+"Promipool",
+1798532957.0118392
+],
+[
+"Cora Schumacher",
+"GALA.de",
+1798532957.0118392
 ]
 ],
 "told": [
@@ -159,8 +173,23 @@
 "Cora Schumacher",
 "деньги",
 1798531722.1916285
+],
+[
+"Cora Schumacher",
+"ссора",
+1798532957.0118392
+],
+[
+"Cora Schumacher",
+"деньги",
+1798532957.0118392
+],
+[
+"Sarah Engels",
+"признание",
+1798532957.0118392
 ]
 ],
 "day": "2026-12-29",
-"sent": 17
+"sent": 19
 }
