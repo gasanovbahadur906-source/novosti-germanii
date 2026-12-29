@@ -47,7 +47,8 @@
 "yt:video:SyIRoLNIrYw",
 "yt:video:IN3FZf07LcY",
 "CBMioAFBVV95cUxQaUNLR1FKaEFBT3J3a0hyU2ZJeUJWM1R1R3B3RnFOSEJlQVdmbGpGMWZ5ZklGRTdDeXBnS09ORTdKakpPUjFrRFhyN2VodExYcnFfM0ZVb19wTVhhOVZzLW5kZ1Z1dzdSQTVGMHVYS3F1LVc1WXZPalVqc2VOVnFCVXUtdkMxakFKaGtHUHF3aDFKSC1FS0c5bkdtMDdxVUhK",
-"CBMiuAFBVV95cUxNM1hOS2RRU0ZDT3Z3NEpLV1owXzdpTzBIY1J6clBnaVdvUmhnQk9TWXl1c1V0NlhtZHByLUxpRnZQZGNXNXZ1MG1hbURuQngxMGU4eXlRTG1HeDRneHN5R2JsRlZrcEJ2cy1COVFDYndFV29UZkw0UW1vZHptZnFzRkRMb01hX0JHMU9tdGVucGlOeUswQVhpSUstYS1RQTZjZFN4V1dlVGh2cnJ3QWJ3OWxGMkpLdF9Q"
+"CBMiuAFBVV95cUxNM1hOS2RRU0ZDT3Z3NEpLV1owXzdpTzBIY1J6clBnaVdvUmhnQk9TWXl1c1V0NlhtZHByLUxpRnZQZGNXNXZ1MG1hbURuQngxMGU4eXlRTG1HeDRneHN5R2JsRlZrcEJ2cy1COVFDYndFV29UZkw0UW1vZHptZnFzRkRMb01hX0JHMU9tdGVucGlOeUswQVhpSUstYS1RQTZjZFN4V1dlVGh2cnJ3QWJ3OWxGMkpLdF9Q",
+"CBMirwFBVV95cUxNa183MU12Y3FjSTN1YjhIMFdSaG5mMTdlUU10cnQtdE1jajZ5YWQtb2JHc00xOV9GeHV4cDdUTEg3NDNnWXRFMVRaRGFqYy03bHE4bEZpMk53d1J6LW9SWW9Ua1AtTzc5N2dwMHV3QnNHM3B0eUdyWlJPUEZhbU5ORUpZNFBmb0wyNGxoQWJZZE53RTlpLUczNy1rSXhkdlVDdHVvY2J5MFRFYmdka3B3"
 ],
 "keys": [
 "sieziehtschlussstrichcoraschumacherwillsohnenterbendochesgibteinproblem",
@@ -97,9 +98,10 @@
 "vorwürfegegenkatrinelsnernachskandaltochteranyadramaprominentverwandt",
 "frischverliebtannacarinafeierteweihnachtenmitrazvan",
 "einletztesstatementlauramarialettgenrechnetab",
-"richtigverletzenamiraalysprichtüberstreitsmitchristiandüren"
+"richtigverletzenamiraalysprichtüberstreitsmitchristiandüren",
+"haftbefehlgegen24jährigenführtzufestnahmeinwaidhaus"
 ],
-"turn": 52,
+"turn": 53,
 "log": [
 [
 "Cora Schumacher",
@@ -200,6 +202,11 @@
 "Christian Düren",
 "GALA.de",
 1798540725.6482947
+],
+[
+"Haftbefehl",
+"Onetz",
+1798541654.7313573
 ]
 ],
 "told": [
@@ -267,8 +274,13 @@
 "Christian Düren",
 "свадьба / ребёнок",
 1798538546.389501
+],
+[
+"Haftbefehl",
+"суд / полиция",
+1798541654.7313573
 ]
 ],
 "day": "2026-12-29",
-"sent": 28
+"sent": 29
 }
