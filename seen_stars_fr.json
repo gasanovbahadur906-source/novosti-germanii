@@ -121,7 +121,8 @@
 "CBMiwgJBVV95cUxQMEFfdGFGX0Q3Q0hVaVBxMmVncTJCWnd5RG8wSDdzbDQxbDFEeUpaVHZnVTV5QzBqdmp1NFdNMURxVGJ4Vm1PajRQREQxX21mWE15T0J4eVhYMVNwckNpRzk1MS10aHF0T1FmNVo3M0ozeDZmM2xIazNxOV9hdHdPRFlKVUg0M2gxUzV2OUFGZC16aWZPbEFPTXMxYVdwQ2NpRTU4VDlTMVpZZHFxaC1aWFc5ZnlrakVEam1oXzk1RDlRSTdqdUZpV29wNWxtOWExWklaa1U1eVRBYVdGYUFpNnFKMDRnQ3RQWjFUbW10d1NHZW5fbEFMdEFZY2p6QVR5cnVsXzhHcGtGUVpqMVVBcWxadFNMWEkwc1FPVnUwa3puM1p1OGxmQVdLQ2w1SnF5alVjdWk0aUpYTjJnSW5qdVF3",
 "CBMi5gFBVV95cUxQX1ZtYW80SG9oVE9EWF8zbXlzQlJJa3R6M0JqSHJoY1cteW84eWpleGZHcWp4am1QVXlNdjNkWHhxLUlWX0lHUGFqNVBUMUUtcDdtRzlyLWJwZWN2X2thRk1Nb2JHTk5aUEVSM2E1eVpmTkpOMUxvaFNxY0hfbEctb1NFT3doOHJHWkdPQ3hDTjhmMm9sNld4elAtbjB3T0c1ZzNOS010UHg2VmloYmwzQ0M0c1I2MUZ2SzVtcGR5a2pJMjI4VkFOMWFaSmJLdEo5cDFSNXRpMGZqeEFhTkJsTUhLUVkzdw",
 "CBMi2wFBVV95cUxNR0d0aVVEelI4MzhVMXNQQTVMVEJjeURXbm0yWURNbkkyQklJXzFWWHp6RjBRa3BIRGxNQ05sQTcyWUJBNEFQYnZuUTRsMnZtYVlJc2MxQUYxdnhnQjh5M3hWamJuLWJsM1hldGxIS0dZbkJneEV6Y1Q3T0NNb0o5Y29RX1djanJYd0lJbTdMYV8yTUdXakM5WXNhbmVMYm91Q19PSDZzbUI4WE5DbF9xNy1JdzNSRklvcjdNSEZlNnowb3ROQm5uTzlucjIyclJwdUpqcHJtU3pBb0k",
-"yt:video:ykLPAi8sFhI"
+"yt:video:ykLPAi8sFhI",
+"CBMi0AFBVV95cUxOMTlJZllNSHFvQzN2QUEwRS00THIxY2RUcE4wdHR5TmVNWVZSUS03bHZIa2c1LUFiRV93RjBnNVJtTnM5dXpHN1EyU2hnOGJUaGFVbmttTGtBbjlrUkhtNEpNSVl4WFNRcXJpcV9QamZVdlp2cXg5Z3h5T0Z5eV9WeEtUWUVXcUJHM1oxdGtPc2xqZkYyNkE3LTlXZGRCQ2U2bk95V0RJRDVJakpPcEpWNFhQbzFQa3pCYmNYWWJoN0MzU2hhVUh0ZkFrRnYtUEJk"
 ],
 "keys": [
 "exclutometlolavontilssemettreencouplepierreyvesbondonnesonavissansdétour",
@@ -244,15 +245,11 @@
 "emilyinparislamaquilleusefrançaisedelilycollinsrévèlelessecretsdesonteintfraisav",
 "carlamoreauetraphaëlpépinencoupleilsnesecachentplusetsaffichentpluscomplicesquej",
 "menacesdemortcourriersanonymesunanaprèsledramedecransmontanalefrèredunevictimeré",
-"sonplusgrandregretbrunolemaireracontelejouroùilagiflésonfils"
+"sonplusgrandregretbrunolemaireracontelejouroùilagiflésonfils",
+"célinedionsonviolonistesimonroyerrévèleleseuldéfautquilatrouvéàlachanteusezaptv"
 ],
-"turn": 330,
+"turn": 331,
 "log": [
-[
-"Cyril Hanouna",
-"RTL Lëtzebuerg",
-1798613367.0205653
-],
 [
 "Cyril Hanouna",
 "Midi Libre",
@@ -297,6 +294,11 @@
 "Carla Moreau",
 "Voici",
 1798626747.0730333
+],
+[
+"Céline Dion",
+"Voici",
+1798627988.7084472
 ]
 ],
 "told": [
@@ -349,8 +351,13 @@
 "Carla Moreau",
 "свадьба / ребёнок",
 1798626747.0730333
+],
+[
+"Céline Dion",
+"признание",
+1798627988.7084472
 ]
 ],
 "day": "2026-12-30",
-"sent": 25
+"sent": 26
 }
