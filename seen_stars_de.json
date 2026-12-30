@@ -124,7 +124,9 @@
 "yt:video:SmUyo7OezhE",
 "CBMiswFBVV95cUxPYWhTRTNFSDdVRnZabXQ5eHdIRnBPVmctV29WS2Q5SUx6R0hFYzF1Y2NCU3lxTG9MUUdjMVdpSUNaakZtNXd0Wmd5RW5MM21sblE1YTUyLTNmRXYzNUlBd0xVanVCVjUtdV9BYjVaWmVCbkJ6dE1ZdmZRUGF4anpaQWZqTkNaYnVtTl9sdXdhVVpQNmNpbmY5YlVhcDRSTG8zMTRnOTZBNzhtNmdOeUJPWXMxaw",
 "CBMi2wFBVV95cUxNR3dCbjRqNGNBUDd6V2NXWWpBNU5COHNlSlo1bDZqVFZPWjlIcVNYeUNLdlZjVDJxSExQNHNSVXcxZXBLNkFhUEQzX0FOX2Y2YWtwaHN0dnR5TWZDUFhxZVBScElUMjNFeUlnbUsyY2U3YndXTjlyWnJNUHJwdm9ka0RmQnRxOUdqUUxaWlVyclkwNkVyRFZuWG9HUElXaTB2eVRRc2RQb1JYMVZEeUVQZHZsRWxTdk9xQjFoRzZBMDExM1cxbG96c1pKeXhGX3cyNGdaR2RRVDFxVVk",
-"CBMingFBVV95cUxNMGZBTXFmU0VUc01lRWh4RGdoZ1U3cHpub1ltanNBSWdWRERRWlVrZGpzQ3IxMkRNckNnVFo0Z1BpU3Rsak5YcHVGOVpjaV9QU3RoNGtVTFBJWXZrUTAzcnZrT2ViLWg4V185VDlmV21kcDk3NDQ4VkZ4UW1VN2R5T045aUlqcUZLLXMxMU9YaTllaHk4N0lRd0pmOEdnZw"
+"CBMingFBVV95cUxNMGZBTXFmU0VUc01lRWh4RGdoZ1U3cHpub1ltanNBSWdWRERRWlVrZGpzQ3IxMkRNckNnVFo0Z1BpU3Rsak5YcHVGOVpjaV9QU3RoNGtVTFBJWXZrUTAzcnZrT2ViLWg4V185VDlmV21kcDk3NDQ4VkZ4UW1VN2R5T045aUlqcUZLLXMxMU9YaTllaHk4N0lRd0pmOEdnZw",
+"CBMi3AFBVV95cUxOWGpXQUt4UExkTFVjcTVkQlhtbjBnR1ptNzNqMGpwc1UwZE5tc1BGZXg4alpER1VzSGEtSUpUX2VGcUdadGxILWxaR0xPTnYxclJibHJEN1F5bFRJMzNYcUlGeFdMRXFUYzJibE9Dc3NmMnlxTjE4OUM2b2RtT0NWS3ZfT252bnBwQnpleTdZNjhXZUw5a3llTC1lTkU4dkpYRFZBajhQQzczQ0NnYmVwQ3JFRXVsdmVyNjVVdlhVcDdrNmF4eG14WW5CUDlOTkwyb3JpT3ZKRXpJaEdo",
+"yt:video:aktH0AFxg5Q"
 ],
 "keys": [
 "sieziehtschlussstrichcoraschumacherwillsohnenterbendochesgibteinproblem",
@@ -251,9 +253,11 @@
 "neuen10siegeinfinityskinfreischaltenmitfortniteprostrymacs",
 "lauramariarypaziehtnachurlaubmitpietroschlussstrichdaswardasletztemal",
 "internationalerhaftbefehlwiefindeichherausobichgesuchtwerdefestnahmeamflughafend",
-"boxhagenerplatzstaristgestorben"
+"boxhagenerplatzstaristgestorben",
+"rapperhaftbefehldrohtnachunfallindarmstadtdochnocheinprozess",
+"werhatmehrahnungvonfussballquizmitbastighgsidneywilly"
 ],
-"turn": 346,
+"turn": 347,
 "log": [
 [
 "Amira Aly",
@@ -299,6 +303,11 @@
 "Haftbefehl",
 "Anwalt.de",
 1798632004.873578
+],
+[
+"Haftbefehl",
+"hessenschau.de",
+1798632629.2540238
 ]
 ],
 "told": [
@@ -351,8 +360,18 @@
 "Laura Maria Rypa",
 "расставание",
 1798631075.623629
+],
+[
+"Haftbefehl",
+"суд / полиция",
+1798632629.2540238
+],
+[
+"Haftbefehl",
+"смерть / здоровье",
+1798632629.2540238
 ]
 ],
 "day": "2026-12-30",
-"sent": 33
+"sent": 35
 }
