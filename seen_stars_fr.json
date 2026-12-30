@@ -166,7 +166,8 @@
 "CBMivgFBVV95cUxQZnBvQTZFNy02RnA0S3JjMkhBVmJXSVBmdUtqUkFMOUl2OFBTY2dVNUEwSDQtRWxmZmVpdEdTR1JDRlJMTFZhMS1oRUZ2SGhSWjBMeUl1MkpOT3RxXzY1SG5uVE84dl92eG5QcVZfaHZhQXpFY2lHLUYyX3BSYTFZbE5KN1Q3SE9wZTNGaWE4NTRfUmxFUzV3WkItcnhJWXlVTXFxR1FaRU93WkdwVXBTS0FnM09VTmd2ekxWOVZB",
 "yt:video:KEG3MHEF-CQ",
 "CBMi4wFBVV95cUxPbXJSZk54V2ViQi1lYThUancweFVncXRVdDBIQk9pZTFXT05jTnN3N0ZQRVFSMGZiWDU2bkxFQzV5eFRIRzJpRGExWFYycW1qWklOXzVWUGwza3ZtQ2dyR0gwZkpyNkFvRU9ZbWp6a3JZSWNiOWRDV2Y3QnEweUJqQlViYzhHczgxcUxGb0dEN3BpR0VLU0V3c1JQbk9KUXhmbnFzTEt4TkJJZ3pvY3FCeG5CalJfNElQVTFzLVNFSWkxSTE0MGdfOUhhMjBvX0ltNno3RGl4eEZrX2NOelkwdVI0UQ",
-"CBMilAJBVV95cUxNanctUnhBbUVtTERqSjFaaW83VE1nb0l2NzZONkx3amVpdUlCVWhOR1ZUOW0zZDI2cVFFM0xmOEs0MWVBUGhEc0JuWUJfdXRWTks0QW5Ka1FpQ2ZrOUtoOU1wTlZtejdRdW9PdWE3ODE1SkRyYm1kbkdXZE1Xd0pVSHZHaXBzT0dRQnhVVjZGNmp6MDVpRTJGZUpQRy1Nc0l2NU5zdTJzcGJkVG5SdWQxRXBueE9uSGZmN2pLUWpBLXB2aHFJQlV6OEUwc3c5SE5KdFpFTklHbDdrRENQWW1jQnUzYUlIQ1RId09JaGpDSmVob2lXbUszTkJ6SWIzOWZBYy1PV3Q5ZmE2WU9ZQV96RW4wWVk"
+"CBMilAJBVV95cUxNanctUnhBbUVtTERqSjFaaW83VE1nb0l2NzZONkx3amVpdUlCVWhOR1ZUOW0zZDI2cVFFM0xmOEs0MWVBUGhEc0JuWUJfdXRWTks0QW5Ka1FpQ2ZrOUtoOU1wTlZtejdRdW9PdWE3ODE1SkRyYm1kbkdXZE1Xd0pVSHZHaXBzT0dRQnhVVjZGNmp6MDVpRTJGZUpQRy1Nc0l2NU5zdTJzcGJkVG5SdWQxRXBueE9uSGZmN2pLUWpBLXB2aHFJQlV6OEUwc3c5SE5KdFpFTklHbDdrRENQWW1jQnUzYUlIQ1RId09JaGpDSmVob2lXbUszTkJ6SWIzOWZBYy1PV3Q5ZmE2WU9ZQV96RW4wWVk",
+"CBMi4AFBVV95cUxPM3ZnU0xadmxZekFkdDJRQXloQ3RiTUN0UHRNRlNBcXBZVjhaZHVqRlktNkRaM3BhRHphWU1hb0J3Sllta3RpYmJrdEdWaC11OXJwcHBrdFNZN0poYU1XTXptRXRVY3h6WWV5QWhROFNVZUtQLXhJN3Y0WXVodmJ4a2RLODg3MVExNG16Z2VTakF0V2FsckI0TmJEZktpQzAzSXo5Zk96b3RlalJPcGgxaUc5Rmt4VDJtd09hdEtyb3ZRNkFpeklvY09iQ2RaRDNpLWxkUmdyLS1JdnQtbWY3bQ"
 ],
 "keys": [
 "exclutometlolavontilssemettreencouplepierreyvesbondonnesonavissansdétour",
@@ -334,9 +335,10 @@
 "pdiddybientôtlibresadatedesortiedeprisonencoreavancéedequelquesjours",
 "bastoschantonnedevantlesfrappesaméricainessurcubaonparledebombardements",
 "mariateresadeluxembourgmoncœurseserresoncriducœuraprèslaterribleattaquesursonîle",
-"mortdediogenesviniciuslefootballeurbrésilienetcoéquipierdeneymarauclubsantosestm"
+"mortdediogenesviniciuslefootballeurbrésilienetcoéquipierdeneymarauclubsantosestm",
+"danyboonescroquéde7millionsdeurosoùestpassélargentquandsortlescrocetcommentrécup"
 ],
-"turn": 411,
+"turn": 412,
 "log": [
 [
 "Cyril Hanouna",
@@ -387,6 +389,11 @@
 "Tiakola",
 "Le Parisien",
 1798651306.5020273
+],
+[
+"Dany Boon",
+"Hassan KOHEN",
+1798653168.2942636
 ]
 ],
 "told": [
@@ -454,8 +461,13 @@
 "Tiakola",
 "суд / полиция",
 1798651306.5020273
+],
+[
+"Dany Boon",
+"деньги",
+1798653168.2942636
 ]
 ],
 "day": "2026-12-30",
-"sent": 68
+"sent": 69
 }
