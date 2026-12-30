@@ -93,7 +93,8 @@
 "CBMia0FVX3lxTE5kYlNvZjhCUDV4UnJZOUdvaTBKdUw1dEVjOFJRUDhsaHBLYUUxYlB6S1h4d0Y1SEcwa185MUtVMGszclRPS0hqWFFyTzVTTF9JY1k3V29ndFNMeVdySDVST0tnN3pjTE9yVUQ0",
 "CBMizgFBVV95cUxOaVhJUEk4bExwelRqcmVqSjktNUdWTUlPT2ItUzRBb0trWVhSdFRrb3VLVUdxYlN4T1NjTHRJWkdQWXBMcW0xel9HNVBQQklicWhPd3ItMW5IYUJIZkN4T0tXdC1GRDZIN29pOEpqT0w2bmJtZ3dfR2x4VUpsMERBREhGZEt6UG11dUZDRjdMTUc2MUhKNmV0dHNCd0VkRnllQmhxN3NrOW40dlMwakxBbXVPc1puZUxBZElSWGppTVVpdzlxbFB0WmRYMWUtZw",
 "CBMirAFBVV95cUxQOEFxSjJ0bGg0NXJ2M1lwSGlIcjNYa19fX2o2bnVMbF9tUG0wNnIybWMyeFZrMmlWWDV3eU84WGNUb3oyN1dlOXhhTUd1S1NxTXQ3SEwwZWRfQ3JNenZnRkFkSTllQXFsS3UwT1lOMkNucGNEMHpQRjdOWGhqZnJMaHpVM2Ffa3hSdThXaldxSWVJaUhvdldaVHV3aXJnejBVYjBHMzM1WHRvSTZ3",
-"CBMiowFBVV95cUxOS1JjcUZBdHRWTzRTb0xQY2cydWVKb1pMN2tyOFEweDBIekdaZUNtZnltajVmMlFqNmF1eG5nVHU0aTFtVUVMMnpORDJVbWwwZ05oQkcwWWg4dHJqRU5OOXkxc3UtS3p2cUlDWFpVZVNLNVlKRXNrR0dJNUhsbWJ3SmttMXRMb1BIc2ZjS0I1aDY4bXBzNkd4d2tpdW94ZjI5dWlJ"
+"CBMiowFBVV95cUxOS1JjcUZBdHRWTzRTb0xQY2cydWVKb1pMN2tyOFEweDBIekdaZUNtZnltajVmMlFqNmF1eG5nVHU0aTFtVUVMMnpORDJVbWwwZ05oQkcwWWg4dHJqRU5OOXkxc3UtS3p2cUlDWFpVZVNLNVlKRXNrR0dJNUhsbWJ3SmttMXRMb1BIc2ZjS0I1aDY4bXBzNkd4d2tpdW94ZjI5dWlJ",
+"CBMiyAFBVV95cUxQZ1lETFdFeVRneGE2SzJKc3JhQ0dudlFHcElOSmJkTXZ4NXZGbzVzal9PTklEMWxIQjRDLVQ5WFd4T0ZRVjN4eTFMbFJMa0dSYy13c3dsZnYwLXNHVjJUd0RReDhfYmd4ekl6WHFoNVVWbGhZTGhIeXV4TV9GTnhDekhZdW40ZmZlZ3RnSnRVeDdQNlRoNFZrejM3eThiZHltMXFIT1hVN0F1WlUyQkJIVjYwbm1xOXRtY1NBZ1pER0Rad2k2WkNKcQ"
 ],
 "keys": [
 "sieziehtschlussstrichcoraschumacherwillsohnenterbendochesgibteinproblem",
@@ -189,9 +190,10 @@
 "festnahmenflottegerichtwaswurdeausgretathunberg",
 "medialepeinlichkeit2026rtlbautegilofarimdiesiegerrampejetzterhältdersenderdafüre",
 "carmushkasmannniclassprichtoffenübermöglicheseheaus",
-"nachliebesauslucasbravogibtsichselbstmitschuld"
+"nachliebesauslucasbravogibtsichselbstmitschuld",
+"coraschumacherenterbenpertestamentwannkindergeldverlangenkönnen"
 ],
-"turn": 294,
+"turn": 295,
 "log": [
 [
 "Tom Kaulitz",
@@ -202,6 +204,11 @@
 "Gil Ofarim",
 "Saarbrücker Zeitung",
 1798613053.9056606
+],
+[
+"Cora Schumacher",
+"Rhein-Neckar-Zeitung",
+1798616476.68255
 ]
 ],
 "told": [
@@ -219,8 +226,13 @@
 "Gil Ofarim",
 "скандал",
 1798613053.9056606
+],
+[
+"Cora Schumacher",
+"деньги",
+1798616476.68255
 ]
 ],
 "day": "2026-12-30",
-"sent": 6
+"sent": 7
 }
