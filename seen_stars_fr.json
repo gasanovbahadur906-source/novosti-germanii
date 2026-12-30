@@ -134,7 +134,8 @@
 "CBMiuwFBVV95cUxOLWg0blloSkh2OWxWbVBsR25KWFR2YjhrUnlOeW9ESGdjLTBSQUJFUzJsRlFhLXpwRFNxNDBIckFJWHpfMkFDbHV6S1NjN04tYnhEU2dLaU82M1RocWVjeG1xdV9SdUdmRnlGMFNLQzctVDNlUTd3WlNBcDFYdnFXUlVxaUJ1cnJnMXVIeXpmWFVEXzlwRzdhZG9fTXJMMFhScEQ1ZnpGeVRycTdWRGVjbE1rY205Q2RxWGxn",
 "CBMihgFBVV95cUxQRUFqS2FRdVVrQXhpeXZZWi05d3c2SWJfeGd5a0tFc1lfV2ZBSzd6REFjalBSaXhyMm1qWTBudXV1Ylp1ajZmcGNTTGs2MmsxV0diUVNCY1hORFZLXzRqVmdwQnBhRWg3bXhlWDFUNm5ROFpjZzgxNWQ3VXlKR1ozRjZMN1FjZw",
 "yt:video:74v7whC4etM",
-"CBMiiAJBVV95cUxPWlVOUFV3cFVHVkxZbFBQRjBLVHAxU3UyRnZBbnJ5Nkpsb3FhMDVDOFhEQm8tcmZuMmhrcFQzYkRLcDRzcy1ncWhUcUlLd2U4bEdiZnBkY25iZmFRVl9JcDRLNWo3YVg2ZHdqbzFOUHlTWWo4S1d4OXhCQ1hwQVNtQlFjM1VLM0tDVm1DUjJXZVVDSXMzcDNOc2ZlUzJ3ZzhTemJJZ3MyQS00MkxsSFlHRDdxU3BCcG1rRUNES3RSOHJEb0xleGp2MXJZMFczTTBpaDcxdXdrdjRudEZFY3hpczlQVjRpS1JLZ2VHYUlmNUU1Tk1aQnMzd1AxQldxX3pVcnBOa3ZqdHo"
+"CBMiiAJBVV95cUxPWlVOUFV3cFVHVkxZbFBQRjBLVHAxU3UyRnZBbnJ5Nkpsb3FhMDVDOFhEQm8tcmZuMmhrcFQzYkRLcDRzcy1ncWhUcUlLd2U4bEdiZnBkY25iZmFRVl9JcDRLNWo3YVg2ZHdqbzFOUHlTWWo4S1d4OXhCQ1hwQVNtQlFjM1VLM0tDVm1DUjJXZVVDSXMzcDNOc2ZlUzJ3ZzhTemJJZ3MyQS00MkxsSFlHRDdxU3BCcG1rRUNES3RSOHJEb0xleGp2MXJZMFczTTBpaDcxdXdrdjRudEZFY3hpczlQVjRpS1JLZ2VHYUlmNUU1Tk1aQnMzd1AxQldxX3pVcnBOa3ZqdHo",
+"CBMiwAJBVV95cUxNc21kQ2VETmx0b3pyNnBUa0MxR1NFZzF5dWphcHBaRGwzbDByQnZqMUR2d3BWeTQ4bWV1VUJ1eE5FQlRKcXBPSHpmUEY3WEdoNWJiTWtpVFh3S3A5UWpQSXRpUHdYa19iQzUwcGY5NTg4VUJ6YnEybWNDRWo4bWtYLWRfZ1JIc3l4ODVJekcxa1owQ2h3MXZUN0hSUE9ZQWNhN3Z3WXpvX0RMV1FmYUlwSUVyUHU0MDJ2b1QwUFRqSHBxZWlTT2ctNWs2cndwaTNjNEE1U2otZVpNNDZ4N0p2YXMzaGRIMHhzb0lhb2lYNGhJd09uc2hXR3dsOUV2bWc0akR2Z3RvNURQWm5ZVzVkcTUxazRVYUdTeUhNREdRMm9QZW8wamVsMy1pOGFEcEdYcHktdy1uM3Q0ajR1eERKdw"
 ],
 "keys": [
 "exclutometlolavontilssemettreencouplepierreyvesbondonnesonavissansdétour",
@@ -270,9 +271,10 @@
 "décèsdalainjérômecommentlejournalisteatilmarquéàjamaislhistoiredesdossiersdelécr",
 "omunevidéopolémiquedabdallahfaitsurface",
 "uneinvitationpiègebrunolemaireracontesarencontreavecepstein",
-"lancienfootballeuraméricainprofessionneljonathanmassaquoiestdécédéàlâgede38ansle"
+"lancienfootballeuraméricainprofessionneljonathanmassaquoiestdécédéàlâgede38ansle",
+"aprèssixansdetensionscyrilhanounaetkarinelemarchandofficialisentleurréconciliati"
 ],
-"turn": 371,
+"turn": 372,
 "log": [
 [
 "Carla Moreau",
@@ -298,6 +300,16 @@
 "Vanessa Paradis",
 "Head Topics",
 1798633258.7478867
+],
+[
+"Cyril Hanouna",
+"parismatch.be",
+1798640680.980576
+],
+[
+"Karine Le Marchand",
+"parismatch.be",
+1798640680.980576
 ]
 ],
 "told": [
@@ -370,8 +382,18 @@
 "Vanessa Paradis",
 "расставание",
 1798633258.7478867
+],
+[
+"Cyril Hanouna",
+"ссора",
+1798640680.980576
+],
+[
+"Karine Le Marchand",
+"ссора",
+1798640680.980576
 ]
 ],
 "day": "2026-12-30",
-"sent": 38
+"sent": 39
 }
