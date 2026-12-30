@@ -90,7 +90,8 @@
 "CBMiqAFBVV95cUxNdDFDZjFjTldXenpvOVVsT3JqRlNDZzJXMmg1b0QwaENTelR1WTNFYUdQNkFualpsZHRJWFhuamg4TGt6WEN6UUtVXy1Lb1dkUEoxRkR5Zk9hWVZ6VWxjanRzaVhQSlRXMWdHalg2WDRtN3luMjZfbXJzZDZ5dENtYl9heXpqbzMxVlVKcFltVVlEN2dQbTBCb1FwblMzUVB2R3NlTDhDeDE",
 "CBMiogFBVV95cUxNZWl4R2d3QVNDWXcyX0lEM2FCWjRYQzBEQUlFak8wbjlmNzdWdWV5QWozcVY2UEVPYTJSeDEwS043bWI0QTNTejFwQWlHQXphRG5KVUQ2S01pb1d0T3dBYXA3VWh5cFBNV0ZWaDJ5SEM3cVVpd1FjRTRHOUhtbjV5WDFQMVZGUkFIbjg1WGpWcFRDUmdfanV4VUozMzQ2Zy1HbVE",
 "CBMi9gFBVV95cUxPUXQ3aEEtNHRxNUVRWUZSb0xlWWpLY1BoMV9xd1RTUXFJTXVUdTJnMjhIZ1RXREhDbXp3aURBa2tWSDRhVjJfNFh5WFhUWWRxcDNXN0tXRnE0ZkIzR0I0MnhQTm1vV1RsbVRTZE5xUmVwbnZKbXRtODkzd0l1WnNiRFVsTDJmZlltd2tURW1VYU5yWXV1clNnME1XTjN1cWdkQU1McG9tU0hoSEZkb01ZT04wd3J5R0dCOUcwMmtwdVdmUm5PWlF6NlM2NGVYZC1TRkxXcGFlZHpaVnFxUG5NTS11LWkzWi0wdENkM2c5SC16dVViZHc",
-"CBMia0FVX3lxTE5kYlNvZjhCUDV4UnJZOUdvaTBKdUw1dEVjOFJRUDhsaHBLYUUxYlB6S1h4d0Y1SEcwa185MUtVMGszclRPS0hqWFFyTzVTTF9JY1k3V29ndFNMeVdySDVST0tnN3pjTE9yVUQ0"
+"CBMia0FVX3lxTE5kYlNvZjhCUDV4UnJZOUdvaTBKdUw1dEVjOFJRUDhsaHBLYUUxYlB6S1h4d0Y1SEcwa185MUtVMGszclRPS0hqWFFyTzVTTF9JY1k3V29ndFNMeVdySDVST0tnN3pjTE9yVUQ0",
+"CBMizgFBVV95cUxOaVhJUEk4bExwelRqcmVqSjktNUdWTUlPT2ItUzRBb0trWVhSdFRrb3VLVUdxYlN4T1NjTHRJWkdQWXBMcW0xel9HNVBQQklicWhPd3ItMW5IYUJIZkN4T0tXdC1GRDZIN29pOEpqT0w2bmJtZ3dfR2x4VUpsMERBREhGZEt6UG11dUZDRjdMTUc2MUhKNmV0dHNCd0VkRnllQmhxN3NrOW40dlMwakxBbXVPc1puZUxBZElSWGppTVVpdzlxbFB0WmRYMWUtZw"
 ],
 "keys": [
 "sieziehtschlussstrichcoraschumacherwillsohnenterbendochesgibteinproblem",
@@ -183,14 +184,20 @@
 "nachbettszenemitanyamarwinklutebrichtseinschweigen",
 "nickcannonsexalyssaheftigerstreitumssorgerecht",
 "billundtomkaulitzafdwirbelgesundheitssorgenundzoffsoturbulentwardaskaulitzjahr20",
-"festnahmenflottegerichtwaswurdeausgretathunberg"
+"festnahmenflottegerichtwaswurdeausgretathunberg",
+"medialepeinlichkeit2026rtlbautegilofarimdiesiegerrampejetzterhältdersenderdafüre"
 ],
-"turn": 283,
+"turn": 284,
 "log": [
 [
 "Tom Kaulitz",
 "News.de",
 1798609955.973894
+],
+[
+"Gil Ofarim",
+"Saarbrücker Zeitung",
+1798613053.9056606
 ]
 ],
 "told": [
@@ -203,8 +210,13 @@
 "Tom Kaulitz",
 "скандал",
 1798609955.973894
+],
+[
+"Gil Ofarim",
+"скандал",
+1798613053.9056606
 ]
 ],
 "day": "2026-12-30",
-"sent": 3
+"sent": 4
 }
