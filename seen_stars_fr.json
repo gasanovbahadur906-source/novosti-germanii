@@ -109,7 +109,8 @@
 "CBMimwFBVV95cUxOMEtXeDhKRVNCc0REVzBMc3pCMFpoLUxnVV90T1NLQU52V0tCbEp3Nm5JbnhTWmt3QnpoVTMyaDc2ZUVjMEx1NmxzT2lTQnZicXd3aUxCUXptck5IYlR6UUdrcTV1QWZSYlh2a1AyRlo1cDBjZl92VVhsbjkzUURTU1JFMDlpMUtxTzV0ZElpUkluVjFIeWpnY0Fucw",
 "CBMitAFBVV95cUxQWENIM2c0Q0UxakNvaGtLQV9iUUpycHBQTFRHaUNCRXlXQWtyRnV4aURUbDd1Tk95dXJmVTlzQlg4cW0yLXZOdEVoc0NmOGFOalIxUEk2SEd1UmdxZjhOb3YxdGk5ZXpHc0JqeGdVQTgxbl92N2NwVXpIWGhpeWx1N3NqTFdmZFJlTUxjbUFsZzZQZm8xYUtxOXpzc29OTXppQ3lnclZ3a21aOWdOa1hHb0Rmc2I",
 "CBMingFBVV95cUxQekxBdmZIWC1TQzBXclpSTGQ5NjU1T2k0NWt6bnp5b0JqTHJBX2NEMHkzUm5jS3N3eWM5WlJlakZ0TnRMdmhFMXNkNXMzX3cwYi02VlIxNDNiOTJxeEFjRDB4aUc0X1Z4ckJMWUIxT3g2Vm1rRjkzd3lNbzg2ZFhZRmZmSE1aYTlIOE9nWi1pZG40bjFzWTFMRjZlbnFjUQ",
-"CBMi2AFBVV95cUxNTDFOYWhENHV5WEkxM3luQmpfNFRrRVVwb0pqYW85U2RweVprRG1URUNLalprNVRDeGFwQmllNmxfak5DNWJHclc2UkZvenUyTzNrclF2TWloN3lTT2p5NG02QnVhdUFzQ3FXS3djb0laeDRyQWk3YUhmSUk3VTAyT2RlVjltcjJQUDdhbDh1REQ1VlJsczFidWcwUm9XWFBrUDRxM1h3VVpTZ0V2TC1scXdzbXV6enRneW55dmMyNlVxenB2NWZyeDdZbXJjTlFzMUZxamJCYTk"
+"CBMi2AFBVV95cUxNTDFOYWhENHV5WEkxM3luQmpfNFRrRVVwb0pqYW85U2RweVprRG1URUNLalprNVRDeGFwQmllNmxfak5DNWJHclc2UkZvenUyTzNrclF2TWloN3lTT2p5NG02QnVhdUFzQ3FXS3djb0laeDRyQWk3YUhmSUk3VTAyT2RlVjltcjJQUDdhbDh1REQ1VlJsczFidWcwUm9XWFBrUDRxM1h3VVpTZ0V2TC1scXdzbXV6enRneW55dmMyNlVxenB2NWZyeDdZbXJjTlFzMUZxamJCYTk",
+"CBMitwFBVV95cUxPdVhXUDBheGlYOGFCbGtBbmJQZmY3WW9DTXhBdEM0eGhNcEtoS1RzYjlhdFVEcEo0QXZKSWluTUtIZFkzNEU5WmE4a3I4bW0xanZuNlJuY2w5M3d6WWs4VGtqUWdyeXVxQ2FzcW1SaU56a0p6dTQ5TUQybTgzbldZZW5XamZwcjVoLUd5eXZtWWd6NGlMZXk5UFhwanhkcERaY1ZPd3NoY1MzbVBGLWZWNEJnSHRZV1U"
 ],
 "keys": [
 "exclutometlolavontilssemettreencouplepierreyvesbondonnesonavissansdétour",
@@ -220,9 +221,10 @@
 "76millionsdeurosdamendeschaînenonrenouveléeleparcourssulfureuxdecyrilhanounanele",
 "flavieflamentditavoirperdudelargentaprèssaplaintepourviolquipaielavocatetlesfrai",
 "envoietaprodolirelèveledéfideboobaleclashvaserégleraumicro",
-"staracademyluciebernardoniabsenteduprimedes25anssurtf1ellebriselesilencesurinsta"
+"staracademyluciebernardoniabsenteduprimedes25anssurtf1ellebriselesilencesurinsta",
+"drameduconcertdetiakolajoshuaosihexigeuneenquêteindépendanteetdessanctions"
 ],
-"turn": 303,
+"turn": 304,
 "log": [
 [
 "Pierre Palmade",
@@ -253,6 +255,11 @@
 "Booba",
 "Generations - Hip Hop Soul Radio",
 1798617725.7520492
+],
+[
+"Tiakola",
+"Le bled parle",
+1798619585.7783847
 ]
 ],
 "told": [
@@ -280,8 +287,13 @@
 "Booba",
 "ссора",
 1798617725.7520492
+],
+[
+"Tiakola",
+"суд / полиция",
+1798619585.7783847
 ]
 ],
 "day": "2026-12-30",
-"sent": 13
+"sent": 14
 }
