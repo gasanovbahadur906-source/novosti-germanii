@@ -95,7 +95,8 @@
 "CBMirAFBVV95cUxQOEFxSjJ0bGg0NXJ2M1lwSGlIcjNYa19fX2o2bnVMbF9tUG0wNnIybWMyeFZrMmlWWDV3eU84WGNUb3oyN1dlOXhhTUd1S1NxTXQ3SEwwZWRfQ3JNenZnRkFkSTllQXFsS3UwT1lOMkNucGNEMHpQRjdOWGhqZnJMaHpVM2Ffa3hSdThXaldxSWVJaUhvdldaVHV3aXJnejBVYjBHMzM1WHRvSTZ3",
 "CBMiowFBVV95cUxOS1JjcUZBdHRWTzRTb0xQY2cydWVKb1pMN2tyOFEweDBIekdaZUNtZnltajVmMlFqNmF1eG5nVHU0aTFtVUVMMnpORDJVbWwwZ05oQkcwWWg4dHJqRU5OOXkxc3UtS3p2cUlDWFpVZVNLNVlKRXNrR0dJNUhsbWJ3SmttMXRMb1BIc2ZjS0I1aDY4bXBzNkd4d2tpdW94ZjI5dWlJ",
 "CBMiyAFBVV95cUxQZ1lETFdFeVRneGE2SzJKc3JhQ0dudlFHcElOSmJkTXZ4NXZGbzVzal9PTklEMWxIQjRDLVQ5WFd4T0ZRVjN4eTFMbFJMa0dSYy13c3dsZnYwLXNHVjJUd0RReDhfYmd4ekl6WHFoNVVWbGhZTGhIeXV4TV9GTnhDekhZdW40ZmZlZ3RnSnRVeDdQNlRoNFZrejM3eThiZHltMXFIT1hVN0F1WlUyQkJIVjYwbm1xOXRtY1NBZ1pER0Rad2k2WkNKcQ",
-"CBMiygFBVV95cUxPekdEV2FsblZxaXo4TXZIeFBxOUt6VjlzWlc2RmVKU2EzSk9IMEdHTDJZaGJBUnhQNVd3Vl9KREUtYWlLQWdXNFRVQjNZZ3BRLTBGc2JrT1Nnd2N5UWNJNkpwSm16N0p3NnZPVGEza3dfQ0NtWW5oVmdkaXE3SHF5OXNaYkl6WElXZzQyVDkwQ1ZBUmlFbGM3eThIR2xZREJESEF1VDdGUFhEUlR4aWRyWjBLRWNtTnJuME1Kb09pblhQNzNZeEJmZjNR"
+"CBMiygFBVV95cUxPekdEV2FsblZxaXo4TXZIeFBxOUt6VjlzWlc2RmVKU2EzSk9IMEdHTDJZaGJBUnhQNVd3Vl9KREUtYWlLQWdXNFRVQjNZZ3BRLTBGc2JrT1Nnd2N5UWNJNkpwSm16N0p3NnZPVGEza3dfQ0NtWW5oVmdkaXE3SHF5OXNaYkl6WElXZzQyVDkwQ1ZBUmlFbGM3eThIR2xZREJESEF1VDdGUFhEUlR4aWRyWjBLRWNtTnJuME1Kb09pblhQNzNZeEJmZjNR",
+"CBMi2wFBVV95cUxNbHpGUDJuWjl5SWtQbHNzQnE3dVItTzhZdDI5ZmxyNnF0R0R4OWdtUEFjbGcxVHBUaHlmR2RQZjVtNnAzamZ3Qlozd19LQzhRMzVuZ2I3cEVWNlRoSFhtbUF4cmVPeDZlaC02RHh3bGJSUXpjQ3JySENiOU83NFJLdjZqZkZaZ3JPR1pKclpVMGNTb1hldV9kYkE0a3FMelY2UnhZeDFZU1JONGM4RVFSMUN1bHpKcTM4RUMxOVZaWHlicE04cGgzTzd4dEU4cVpISXVCOWxSYk1NNW8"
 ],
 "keys": [
 "sieziehtschlussstrichcoraschumacherwillsohnenterbendochesgibteinproblem",
@@ -193,9 +194,10 @@
 "carmushkasmannniclassprichtoffenübermöglicheseheaus",
 "nachliebesauslucasbravogibtsichselbstmitschuld",
 "coraschumacherenterbenpertestamentwannkindergeldverlangenkönnen",
-"nachberührungseklatbeiprominentverwandtmarwinklutebrichtseinschweigen"
+"nachberührungseklatbeiprominentverwandtmarwinklutebrichtseinschweigen",
+"polizeinewsrheinmünster30122623jährigerinauslieferungshafteuropäischerhaftbefehl"
 ],
-"turn": 298,
+"turn": 299,
 "log": [
 [
 "Tom Kaulitz",
@@ -211,6 +213,11 @@
 "Cora Schumacher",
 "Rhein-Neckar-Zeitung",
 1798616476.68255
+],
+[
+"Haftbefehl",
+"News.de",
+1798617720.8074358
 ]
 ],
 "told": [
@@ -233,8 +240,13 @@
 "Cora Schumacher",
 "деньги",
 1798616476.68255
+],
+[
+"Haftbefehl",
+"суд / полиция",
+1798617720.8074358
 ]
 ],
 "day": "2026-12-30",
-"sent": 8
+"sent": 9
 }

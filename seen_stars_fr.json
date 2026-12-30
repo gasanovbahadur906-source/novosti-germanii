@@ -107,7 +107,8 @@
 "CBMijgJBVV95cUxQYzdjcFdjNjhnNXdTQXZsbkZmV29reXZqaEJGQ1VGYzFBcVhEbXoxU3RKLW5YX2M4a2xWVWw0Nkw1OE1WVHZhd3RfMjVzNnNoWXFJaVFuSXRjSGx2c2xhYl9RSkhEWVRwN0trSVdmcjZZOFBQd21CWjljNldxT0dEb3RfOXFQRm1ROWVnQVVGWlVQb29zZkRrc2xuMTZVT2x5cWd2V3htc0tnZjY1NURpX19INVkxMTdJMWJnOWwyMUpTREEycWZENm9WdGZVaUdmdFAzOUJOanJKUkFXbDliSFVsSlgtM2pXQ2tzb3k3cW1GTVd0UFRsd1ZmN1FvLU50R3BaWENuQTVGczZjM2c",
 "CBMiigJBVV95cUxQX3h0ajlRbTJXbE1abDFYMjhFdk5CemFtMWxfY25TWDZXMVdFM2NoTzdtYlNRd202RnlfWExCUmQ3YzhrUkx2S0diZmNsQUZxcW5oVHRrclpOdks2Q28wdVRtdkFEOHZMdzlfYUZKenA4TGFwdDl0WFBoaDN6SDdKbVVINXRrNzJJY1I0Tm0tdGNNbzMxNmlPbEtZX09XQjM4MHRVbThZVHBYZVRYbWZHcVJnQndabGJRN3I4S19mRnJwXzRXNUl3T0xUbGhfbVF0amR1aGcwN3pKaE5KUEh3QkY5N0VWM0N5Q1dQdFFFNjRnSmpFcDlTYXVFTldMdlc5cGJSejNLQ0NxUQ",
 "CBMimwFBVV95cUxOMEtXeDhKRVNCc0REVzBMc3pCMFpoLUxnVV90T1NLQU52V0tCbEp3Nm5JbnhTWmt3QnpoVTMyaDc2ZUVjMEx1NmxzT2lTQnZicXd3aUxCUXptck5IYlR6UUdrcTV1QWZSYlh2a1AyRlo1cDBjZl92VVhsbjkzUURTU1JFMDlpMUtxTzV0ZElpUkluVjFIeWpnY0Fucw",
-"CBMitAFBVV95cUxQWENIM2c0Q0UxakNvaGtLQV9iUUpycHBQTFRHaUNCRXlXQWtyRnV4aURUbDd1Tk95dXJmVTlzQlg4cW0yLXZOdEVoc0NmOGFOalIxUEk2SEd1UmdxZjhOb3YxdGk5ZXpHc0JqeGdVQTgxbl92N2NwVXpIWGhpeWx1N3NqTFdmZFJlTUxjbUFsZzZQZm8xYUtxOXpzc29OTXppQ3lnclZ3a21aOWdOa1hHb0Rmc2I"
+"CBMitAFBVV95cUxQWENIM2c0Q0UxakNvaGtLQV9iUUpycHBQTFRHaUNCRXlXQWtyRnV4aURUbDd1Tk95dXJmVTlzQlg4cW0yLXZOdEVoc0NmOGFOalIxUEk2SEd1UmdxZjhOb3YxdGk5ZXpHc0JqeGdVQTgxbl92N2NwVXpIWGhpeWx1N3NqTFdmZFJlTUxjbUFsZzZQZm8xYUtxOXpzc29OTXppQ3lnclZ3a21aOWdOa1hHb0Rmc2I",
+"CBMingFBVV95cUxQekxBdmZIWC1TQzBXclpSTGQ5NjU1T2k0NWt6bnp5b0JqTHJBX2NEMHkzUm5jS3N3eWM5WlJlakZ0TnRMdmhFMXNkNXMzX3cwYi02VlIxNDNiOTJxeEFjRDB4aUc0X1Z4ckJMWUIxT3g2Vm1rRjkzd3lNbzg2ZFhZRmZmSE1aYTlIOE9nWi1pZG40bjFzWTFMRjZlbnFjUQ"
 ],
 "keys": [
 "exclutometlolavontilssemettreencouplepierreyvesbondonnesonavissansdétour",
@@ -216,9 +217,10 @@
 "cestunhommeméchantleprésidentdelafondationbrigittebardotsortdusilenceaprèssaviol",
 "delasixièmeàlapremièreplaceenunanmalgrélespolémiquescyrilhanounadevientlapersonn",
 "76millionsdeurosdamendeschaînenonrenouveléeleparcourssulfureuxdecyrilhanounanele",
-"flavieflamentditavoirperdudelargentaprèssaplaintepourviolquipaielavocatetlesfrai"
+"flavieflamentditavoirperdudelargentaprèssaplaintepourviolquipaielavocatetlesfrai",
+"envoietaprodolirelèveledéfideboobaleclashvaserégleraumicro"
 ],
-"turn": 297,
+"turn": 298,
 "log": [
 [
 "Pierre Palmade",
@@ -244,6 +246,11 @@
 "Flavie Flament",
 "Hassan KOHEN",
 1798616792.2902415
+],
+[
+"Booba",
+"Generations - Hip Hop Soul Radio",
+1798617725.7520492
 ]
 ],
 "told": [
@@ -266,8 +273,13 @@
 "Flavie Flament",
 "суд / полиция",
 1798616792.2902415
+],
+[
+"Booba",
+"ссора",
+1798617725.7520492
 ]
 ],
 "day": "2026-12-30",
-"sent": 11
+"sent": 12
 }
