@@ -113,7 +113,9 @@
 "yt:video:fTPnMt5szBI",
 "CBMiwwFBVV95cUxQRzZBN2gtLTU2THZiWGx1Sk5kUFdmV0FOTmpRcGZCQkNCRnF3blRDSFM0V2hiQ180dmI4eXlqa2JjWmZGZXRpdGRpSWRld2dDdEJFOHNJYUNyYnR5ZnRKd3VmZXNYY29wb2FraVl2QXQ2UW1NbTlRRHprVjU3X0ZORDh5aXRqQVZsNUpra1ZkZXlZNmkxbVU0OEdPYUhOZ3o4Y1E3SUhDY1VobTBUQjdWOFEwNmgyYzlzT3FoMm1iVlV5Snc",
 "CBMi0wFBVV95cUxNM2twTzE3dVZtYjhLMDNIWjh1QzVoUVo1YnB0aW9iNVZpQjJaU2pqM3E3VWgyMEFnVEhsMHBwX3RpMWhMTjc2cHQ2RmlfcEVZYVhIaE0tOF9HT0F3RWl1MzR5MUVNNGhaeW9RVlh6d05vZGVvczFBNXViS2dzd0lhTDcxanNteDhfLTY3SGdUZHFNdWUxSEtUNG90SjVFSUFxU2Z0NDNSbTM1TmJnZXdrM0dDUk9oc0hTYXVPalVpOWFVZVhTbmNxVHlHSVJDcHFKZlhn",
-"CBMimwFBVV95cUxPR3kzOTRDcHlPZ3gxNkhQMjZjVWZGY0ZRUVFTOGZWdlpuSmdtdVFsczU4WWVGV25Uc2s4Z20zelJqV2JXMUtzWmRNTEk2LUhTREJqYjgyenhIT2tGUm5PdXZlWGMtLTdyc0NkaTdKY09ua244LTZycE56eUN1YmUwNVM4Q1RWaWNKcElmM19vRk9rR0VGQk54OFR3Zw"
+"CBMimwFBVV95cUxPR3kzOTRDcHlPZ3gxNkhQMjZjVWZGY0ZRUVFTOGZWdlpuSmdtdVFsczU4WWVGV25Uc2s4Z20zelJqV2JXMUtzWmRNTEk2LUhTREJqYjgyenhIT2tGUm5PdXZlWGMtLTdyc0NkaTdKY09ua244LTZycE56eUN1YmUwNVM4Q1RWaWNKcElmM19vRk9rR0VGQk54OFR3Zw",
+"CBMi5wFBVV95cUxNUDJzRzlVTVVUVVdlY29iLVZBSmRtNGZqVm52NzFMcThtR1EwY0o0SDNQWnZkZUtocDh3SjlVeGxYZmJpWkVrZUhGUS1abWxmLWxMbk9GZzkyNkwyazljSXZVeGRjQy1DV25VSW5USlNpZk1HdXFzeFZVaVd2dVJjSGlCX1J5aXdzUWEycW5YUGdER192bVhLQ1VaU1Z2OTV3YVYwZ25UTUpWalFIWXpsa251WWtxWDZPb2F4US1qWjYxa1BCUXhoTWE3TkxHRVAwTllSMU45djlzWHZFNEdsQ1VfWXQtOTQ",
+"CBMiqAFBVV95cUxQajhCbkdLcUE5YmdwNWRVMEI1MDVtUnZGWm9rTml0blIyTUxKWEo1US15RVN4YThjekhnQXZuWjh4NjlpNWlqZ3AyZTZGLVFINFRiZUhDei1MWmZiVTkzcTctaHlOODRJLWRNd0Z3SG9HQ0JHT2NreDJKczF4UkJmRUcxVlhBVWJKLUtQb28yWU51MHlMWklwWGVjZWhLS1FXQ3hMcHQ2dEY"
 ],
 "keys": [
 "sieziehtschlussstrichcoraschumacherwillsohnenterbendochesgibteinproblem",
@@ -229,15 +231,12 @@
 "nachfummelblamagemarwinklutesstatementeinschlechterwitzprominentverwandt",
 "silviawollnygewinntvorgerichtlautservetabernurauseinemskurrilengrund",
 "exdschungelcampermeldetsichnachbeautyopausdemkrankenhausfreuemichsehraufdasergeb",
-"ikoneevebrennergestorbenpromipool"
+"ikoneevebrennergestorbenpromipool",
+"amiraalyüberstreitmitchristianichwillverletzenaberrichtigverletzen",
+"anwaltimtupacfallmichaelsanftstodesursacheenthüllt"
 ],
-"turn": 330,
+"turn": 331,
 "log": [
-[
-"Gil Ofarim",
-"Saarbrücker Zeitung",
-1798613053.9056606
-],
 [
 "Cora Schumacher",
 "Rhein-Neckar-Zeitung",
@@ -257,6 +256,11 @@
 "Silvia Wollny",
 "TV Movie",
 1798626434.1335623
+],
+[
+"Amira Aly",
+"BILD",
+1798627677.7283242
 ]
 ],
 "told": [
@@ -297,5 +301,5 @@
 ]
 ],
 "day": "2026-12-30",
-"sent": 26
+"sent": 27
 }
