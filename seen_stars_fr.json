@@ -129,7 +129,8 @@
 "CBMiywFBVV95cUxNeDMtZlJrTzVMWGVncGVxTENOeWdtendaQndMakxnSmRjVHJuVG52WC1TbkNLSFlLNlo0bTcxSERUamlkSUo1NkN6SmtxTVJIREc3N1JVcXpNcHhJX0xBa2xCRGIzbmZhZXR5SHFzZ0VLbXgwaTJkcW9FYUlOc1pibmZxLTQxUjkzaFVQeU5FUGRlZ1d1SktJamdnbUdmV3p4QzNuY0ozRTB1U1k1YVRfVzduekhubXRncGdOcWR0MnFQcExIcGtxc0VLSQ",
 "CBMivgFBVV95cUxPSmdod2JNRUdxb2lTVWRDdzUzc0lSV0dPZG9BNVRBcUNDUG96STd0czg5d0s3YUJGLXN0RmNmeEhRSFZnVkNCamltZWNPZkJsb2F0WHJfRm44MGViZTFjTXJsTVhZQ0h1bzFtRFBuRGppOW11OE9laEVhSlI2ZEx5WWNtbnJOckJrUEZHOE14YWdZREFWNTUzYzhSWVRzaUxZUE4xanNkcnhuS0FMN29ZNUFOdUxaRWRmaHJZT1VR",
 "CBMi_gFBVV95cUxNNjNGMVhrV2pWaEkzdjBOalhoOVNTR2JwRGVlUTRnU29Db1ZTa05DZFQ1bWpkR0xLUDFHNEJGSUxEVFpIVDNuZHNDTHJWQ09EcWtwc2h6LTY2eUMyeVRnMmVDZkhyOGlpLXhlRG1VaHdtYktYc1BUcVh2Q1lKT1VoZ0F5bEdjSGNjTlc3alBjWVdVcTdEMWVjbGVtdkJKa3ZMTExsTHZlZ2owMDY4aXVQRnBVQ0VncnFrM2NFQmplSnJXd1RRYnNSRktHWVJVLVB4aUNjM0dmWDhyOWQ0ZGV0M3BhV2tuaE90MG42eDZjclZCdnNIampaTWRPNDRldw",
-"CBMixAFBVV95cUxOeGFKNmdTLUtVT2Rva09HZFNLODhJYzc4OHdrbGM1TkZkcnIwdUJYdXBoOEkzVWlUWmQ1QnZXS2k1TTBxQzktMWtSTkgxNFdCY0NiWV80ZXo3TnYtQm1BU1doU0NjeXBhcFhmQnZYcENJRUNDdFJTaE9jUEhHNGo5Um5ITjNWaDBkbFVQMjB2Ym02Y1NMcWk3WlB0WUItQ3NIbDhFb1pRS3dkem12QVl1N3NtTXhVRWtnRlY1T29Yc2kxSFVR"
+"CBMixAFBVV95cUxOeGFKNmdTLUtVT2Rva09HZFNLODhJYzc4OHdrbGM1TkZkcnIwdUJYdXBoOEkzVWlUWmQ1QnZXS2k1TTBxQzktMWtSTkgxNFdCY0NiWV80ZXo3TnYtQm1BU1doU0NjeXBhcFhmQnZYcENJRUNDdFJTaE9jUEhHNGo5Um5ITjNWaDBkbFVQMjB2Ym02Y1NMcWk3WlB0WUItQ3NIbDhFb1pRS3dkem12QVl1N3NtTXhVRWtnRlY1T29Yc2kxSFVR",
+"CBMikgFBVV95cUxQcUZOY01rMEZheGJTTFFXUG8zY3BkeXkzSkpIT3dmTWV5dkNMOUx6XzQyU1lEQXRvQXBCa1dNbVhFNGVQV3FoNGJtRjJ5aFY4eXpKX0FqWFVjbHA1MlF0d1NkRnZkOXg5UmhvTnhCUF8weFNWdFJjNURxZEYyVzVONkdyWlk4WWRKLWhrQV93S2xTQQ"
 ],
 "keys": [
 "exclutometlolavontilssemettreencouplepierreyvesbondonnesonavissansdétour",
@@ -260,9 +261,10 @@
 "lafouineetlaprisonpourquoià16anscombiendetempsfichedepolicepubliéeetcasiervierge",
 "pdiddybientôtsortideprisoncoupdethéâtresadatedelibérationestunenouvellefoisavanc",
 "estelledenisetraymonddomenechleurfilsmerlinatteintduncancerrareilsestbattupendan",
-"cambriolagedelennykravitzàparistroissuspectsarrêtésunanaprèscequelonsait"
+"cambriolagedelennykravitzàparistroissuspectsarrêtésunanaprèscequelonsait",
+"vanessaparadisgaëlmonfilslénasituationslesséparationsdecélébritésen2026"
 ],
-"turn": 347,
+"turn": 348,
 "log": [
 [
 "Tiakola",
@@ -298,6 +300,16 @@
 "La Fouine",
 "Hassan KOHEN",
 1798631696.0501344
+],
+[
+"Léna Situations",
+"Head Topics",
+1798633258.7478867
+],
+[
+"Vanessa Paradis",
+"Head Topics",
+1798633258.7478867
 ]
 ],
 "told": [
@@ -360,8 +372,18 @@
 "La Fouine",
 "суд / полиция",
 1798631696.0501344
+],
+[
+"Léna Situations",
+"расставание",
+1798633258.7478867
+],
+[
+"Vanessa Paradis",
+"расставание",
+1798633258.7478867
 ]
 ],
 "day": "2026-12-30",
-"sent": 33
+"sent": 34
 }
