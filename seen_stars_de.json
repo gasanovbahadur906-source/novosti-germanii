@@ -88,7 +88,9 @@
 "yt:video:Ur2TGnKutkA",
 "CBMirgFBVV95cUxObXV1SDN0eFNad3JoNWNydjhORnFFQ2I1R0gzU01PU2pCbXhRanlmdEZUNXdxR1h2RE94eEN1NllnZ1pzSkRRWXRiRWpQMjNVYTBGNURSMWowQXZmTmhQOUgwTUhfUkJHVFNSZXd4bHRqRkQ3T3FIdmZQeDVCMGdqTFA3QWxFNnc0SHlBTmRTNHI4MnFDZzFZRzBvY2lzTXdyWFZ3N3NNVU5sV1lBTUE",
 "CBMiqAFBVV95cUxNdDFDZjFjTldXenpvOVVsT3JqRlNDZzJXMmg1b0QwaENTelR1WTNFYUdQNkFualpsZHRJWFhuamg4TGt6WEN6UUtVXy1Lb1dkUEoxRkR5Zk9hWVZ6VWxjanRzaVhQSlRXMWdHalg2WDRtN3luMjZfbXJzZDZ5dENtYl9heXpqbzMxVlVKcFltVVlEN2dQbTBCb1FwblMzUVB2R3NlTDhDeDE",
-"CBMiogFBVV95cUxNZWl4R2d3QVNDWXcyX0lEM2FCWjRYQzBEQUlFak8wbjlmNzdWdWV5QWozcVY2UEVPYTJSeDEwS043bWI0QTNTejFwQWlHQXphRG5KVUQ2S01pb1d0T3dBYXA3VWh5cFBNV0ZWaDJ5SEM3cVVpd1FjRTRHOUhtbjV5WDFQMVZGUkFIbjg1WGpWcFRDUmdfanV4VUozMzQ2Zy1HbVE"
+"CBMiogFBVV95cUxNZWl4R2d3QVNDWXcyX0lEM2FCWjRYQzBEQUlFak8wbjlmNzdWdWV5QWozcVY2UEVPYTJSeDEwS043bWI0QTNTejFwQWlHQXphRG5KVUQ2S01pb1d0T3dBYXA3VWh5cFBNV0ZWaDJ5SEM3cVVpd1FjRTRHOUhtbjV5WDFQMVZGUkFIbjg1WGpWcFRDUmdfanV4VUozMzQ2Zy1HbVE",
+"CBMi9gFBVV95cUxPUXQ3aEEtNHRxNUVRWUZSb0xlWWpLY1BoMV9xd1RTUXFJTXVUdTJnMjhIZ1RXREhDbXp3aURBa2tWSDRhVjJfNFh5WFhUWWRxcDNXN0tXRnE0ZkIzR0I0MnhQTm1vV1RsbVRTZE5xUmVwbnZKbXRtODkzd0l1WnNiRFVsTDJmZlltd2tURW1VYU5yWXV1clNnME1XTjN1cWdkQU1McG9tU0hoSEZkb01ZT04wd3J5R0dCOUcwMmtwdVdmUm5PWlF6NlM2NGVYZC1TRkxXcGFlZHpaVnFxUG5NTS11LWkzWi0wdENkM2c5SC16dVViZHc",
+"CBMia0FVX3lxTE5kYlNvZjhCUDV4UnJZOUdvaTBKdUw1dEVjOFJRUDhsaHBLYUUxYlB6S1h4d0Y1SEcwa185MUtVMGszclRPS0hqWFFyTzVTTF9JY1k3V29ndFNMeVdySDVST0tnN3pjTE9yVUQ0"
 ],
 "keys": [
 "sieziehtschlussstrichcoraschumacherwillsohnenterbendochesgibteinproblem",
@@ -179,11 +181,30 @@
 "dieses7indiegamehatmichkomplettabgeholtherecomesthehorde",
 "zosiamametsehemannziehtscheidungsantragplötzlichzurück",
 "nachbettszenemitanyamarwinklutebrichtseinschweigen",
-"nickcannonsexalyssaheftigerstreitumssorgerecht"
+"nickcannonsexalyssaheftigerstreitumssorgerecht",
+"billundtomkaulitzafdwirbelgesundheitssorgenundzoffsoturbulentwardaskaulitzjahr20",
+"festnahmenflottegerichtwaswurdeausgretathunberg"
 ],
-"turn": 273,
-"log": [],
-"told": [],
+"turn": 274,
+"log": [
+[
+"Tom Kaulitz",
+"News.de",
+1798609955.973894
+]
+],
+"told": [
+[
+"Tom Kaulitz",
+"ссора",
+1798609955.973894
+],
+[
+"Tom Kaulitz",
+"скандал",
+1798609955.973894
+]
+],
 "day": "2026-12-30",
-"sent": 1
+"sent": 3
 }
