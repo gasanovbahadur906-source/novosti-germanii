@@ -198,7 +198,9 @@
 "yt:video:9d301Pi7DIg",
 "CBMisgFBVV95cUxPa09XdEtKYkxjV1lVZzhCeG5zak1VMVVETUFFd3oxc25oNWwwT1B0a2Fna0hrVGw3VlZGdHBHZmdrdUdGd0FUQ2RfWFdSUVBtZV9pbU1aNXE2R2NCajJBQ245ZHZ0dnVzdmJvclp1M2lyVDNHV1JHVFJIWkdWbEkxb0ZwYUVWbFMxUnFxRlBYWThTVk1ZVXF1ZGJYc0UwS1FtUFRnVTNmenk0d0FNOXFTOEVR",
 "CBMipAFBVV95cUxPZDB5NGZYWTVCT2pSaFFUNFFKazVLaUJMaWNocHFhUTRvei1ubXZ2eXhQSUJtdGFDLWNPeWMzTzhGTW5YMTlDX2xRMUpMdmgyTC1fazhzNnYwM1BQTzdqZzlQNzNtZnBwSGktSF85ZURfczBaTndYT3Z5QWxfZGNqeHhGWUxUX0JiMTQyUVRkVmlNblJqVm1QeUdRQ0Jvb1dTQXMzQg",
-"CBMiqAFBVV95cUxPUEpwdktyN1JDWU5haXVwWXhGNHg5SmFMdmZ1bldsNVVsNUFBYnhMZzdaNDc4ZGZfaEZIVE1GZURLNm5UTTFJaERLQVQ3NlZvOThSQWZjTHVlRHNLSEdhb0kwY0xtWXc4MUoyUW9qM21rTTJTX0RTRG5qY2ZjODZsYmpkdl9hdEJXcGRQOFVVWmVoMkVCLUV5d1dtVk5VeklnYnU4VmlDQmo"
+"CBMiqAFBVV95cUxPUEpwdktyN1JDWU5haXVwWXhGNHg5SmFMdmZ1bldsNVVsNUFBYnhMZzdaNDc4ZGZfaEZIVE1GZURLNm5UTTFJaERLQVQ3NlZvOThSQWZjTHVlRHNLSEdhb0kwY0xtWXc4MUoyUW9qM21rTTJTX0RTRG5qY2ZjODZsYmpkdl9hdEJXcGRQOFVVWmVoMkVCLUV5d1dtVk5VeklnYnU4VmlDQmo",
+"CBMinAFBVV95cUxQZnlTSmt3VXRRUVh4dXY3eTktN0lxd0tHVF80RWZEOWM1NXBZZHM5cWNpTTJxTWJOLXJ5SzVYdnVTaTVBbVJONDMzTVk5N2pZMU5jY1RxNjlSVDV4ZW9pZHRTcko2NXRtQlpXdzBLbTd5LUtxZ2RvVDRPQTJCX0tZNlNkRWNGYkZWbE1XZ2NoaTFjTkxNY1BKZE1OS2U",
+"CBMiqAFBVV95cUxPVU9NSWk2ejFucHFyb292WDJtVi1mbmJnSEc5MW1kTm03ZXdUN2FCYkktU041TzRtaUVWZ2k3Qng1RHNYbE1HdkVmMG9UV0pjQ3QxZWJhQTdMWC1GUnVndGl2YWQ1ang5bUtpY3Q0blZrbkNtbzNTY2NXM0ZoUFM3OC02dWRrbXpKTnc3VmowSWJ5S2FPZGQtS0RSVnhBaVpfRTQ0LVcwVnQ"
 ],
 "keys": [
 "sieziehtschlussstrichcoraschumacherwillsohnenterbendochesgibteinproblem",
@@ -399,9 +401,11 @@
 "ichkannallesingoldverwandelningta5",
 "amiraalylegtgeständnisabimstreitwillsienurverletzen",
 "währendkrebsbehandlungkatykarrenbauershaarsindab",
-"johnlegendtrauertseinvateristmit77jahrengestorben"
+"johnlegendtrauertseinvateristmit77jahrengestorben",
+"unfallindarmstadtprozessgegenhaftbefehldochnichtvomtisch",
+"nachclinteastwoodstodexfraudinabrichtihrschweigen"
 ],
-"turn": 585,
+"turn": 586,
 "log": [
 [
 "Cora Schumacher",
@@ -422,6 +426,11 @@
 "Amira Aly",
 "T-Online",
 1798705726.908957
+],
+[
+"Haftbefehl",
+"Hiphop.de",
+1798706656.2934554
 ]
 ],
 "told": [
@@ -444,8 +453,18 @@
 "Amira Aly",
 "признание",
 1798705726.908957
+],
+[
+"Haftbefehl",
+"суд / полиция",
+1798706656.2934554
+],
+[
+"Haftbefehl",
+"смерть / здоровье",
+1798706656.2934554
 ]
 ],
 "day": "2026-12-31",
-"sent": 16
+"sent": 18
 }
