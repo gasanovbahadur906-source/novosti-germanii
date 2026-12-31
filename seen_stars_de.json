@@ -233,7 +233,9 @@
 "CBMiqwFBVV95cUxObXdFMVR5bHJGcUJnSlRfcXdNNUlsem9PMkpRWWk4Y0FKUmVGd01RZGc0aXV3MThUckxESlZEOW45LWRuMEMxd01Yb01keDhVendPTHNjZWtSMjZHYU1HZGxkVHVuNjN2aF9VOHJlRlZkcnJVMnRzWERXdnUzVkY4MThvUEVNUThnb3A5NXBWSHN2V29OMDNXenp6MnNfa2t4Um40RmJIVUtFQTA",
 "CBMiqgFBVV95cUxQWGxscnhiUkVLNElORzM5Nkw4bFdZZ1hRZmdXR1JOakVrNFpwQ2hrUU5pYkVBdlZHZlhnaFhJc2w5cWhDVWV0VVZuYkExX1padV9qWTVPNzNsdGgwd0VYUC1VeXBtQko3M1Z6c19laEZpZWgwTTZjNHhnMkhBX0d5SHlLUWNEOHlNQXBGUUNDTlR0MkFDUUtqZmlYRGNQREpMTTV5RnpMcG9LZw",
 "CBMif0FVX3lxTFBiLWVjeWE1X3FydmJZNUxFalFhWkl6NnZOQ1o2dllvaGc2VnZTWjJzaUZmRV9Vc3BSeXYzQVVyX18ybklmVVhTcHhXRDF3VDlpbXJhNmZjMUZqQWpmeDJ5czhHcGpob2d6MkhpX19FZW5WckFtRy1jNU95V0JSdjg",
-"CBMilwFBVV95cUxPRTRtaXdOcG4yWlpaMVdzMWhjSXZuM2czblVxbTB4VW0zUWZiSHM0WjZMcFNNbTR4aHZScTRaX1lEdjZDQ3JieUdzWTBFRTByTzdMWUpCTUcySlAwTnh0MzZGX0RheWRySzlHbHk3WWdjYVBjRld0MVl5NFlPcDdzN01wcmMyMGoyNVZtVGdEMFNLV2ZwRHVj"
+"CBMilwFBVV95cUxPRTRtaXdOcG4yWlpaMVdzMWhjSXZuM2czblVxbTB4VW0zUWZiSHM0WjZMcFNNbTR4aHZScTRaX1lEdjZDQ3JieUdzWTBFRTByTzdMWUpCTUcySlAwTnh0MzZGX0RheWRySzlHbHk3WWdjYVBjRld0MVl5NFlPcDdzN01wcmMyMGoyNVZtVGdEMFNLV2ZwRHVj",
+"CBMi8gFBVV95cUxQakxveC1uNGZicmJrajdnMnpQT09ib2llT01oNmlCblZ1Um9yaEp6U2RMbGhnQ2JraFJUTVJ0MVJucm41aWJOeVVOTU56emI0dzNrTVJET1BjNjlwQ1J2RURTdDFkaldpdE9fckFmdTBiOVU3WWlNVFlfcW1EOUJUa0k2R1RCMkVHbGswUHlwWUpmcF9sWWdZa212cDNXclp6OUpqV3lQcm1scFJKMkJ1MmktNHZya3NEOWdGcXJHalAyTk02c2RoOWVaZFZJUzZOTmhmcXROMlhIMV95N0g3amRRT0dfUEw1V0ZKMnphTzEydw",
+"CBMipwFBVV95cUxPNE1tb1ZyWTlCSmpHTUpfSUpfQnpzekxnYUpjUW0xLVkxbkE2UGw0dzQ3clFZU0c2ZkstYmFfUVQweHJsS2tQdTVnbTV3a2pNVjM0NE1DUGFXQzIyc2o2aWpiR2E1VGFpZXZMUWFDc3pxcGUxWkpncjRPVmpFLWhuUmJJNEpqejNsWFNHX1J4c2hmTHp4ajNudEpSeFE2RnVyc0dZRlNZcw"
 ],
 "keys": [
 "sieziehtschlussstrichcoraschumacherwillsohnenterbendochesgibteinproblem",
@@ -469,9 +471,11 @@
 "nurmonatenachkrebssnookimachtneuediagnoseöffentlich",
 "krebskrankekatykarrenbauerzeigtihreneuekurzhaarfrisur",
 "unglaublichereisemaikelhatdenkrebsbesiegt",
-"tochtergeheiratetwoodyallennenntvorwurfhirnloseverleumdung"
+"tochtergeheiratetwoodyallennenntvorwurfhirnloseverleumdung",
+"borisbeckerrichtetnachdertrennungvonsvitolinaeineemotionalebotschaftangaëlmonfil",
+"nacheheaushadebjulianzeigtsichmiteinerneuenfrau"
 ],
-"turn": 668,
+"turn": 669,
 "log": [
 [
 "Leni Klum",
@@ -487,6 +491,11 @@
 "Haftbefehl",
 "WDR",
 1798727118.1995943
+],
+[
+"Boris Becker",
+"Tennis World DE",
+1798732664.617139
 ]
 ],
 "told": [
@@ -529,8 +538,13 @@
 "Leni Klum",
 "скандал",
 1798721215.8236623
+],
+[
+"Boris Becker",
+"расставание",
+1798732664.617139
 ]
 ],
 "day": "2026-12-31",
-"sent": 48
+"sent": 50
 }
