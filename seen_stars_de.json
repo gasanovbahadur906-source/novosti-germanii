@@ -202,7 +202,8 @@
 "CBMinAFBVV95cUxQZnlTSmt3VXRRUVh4dXY3eTktN0lxd0tHVF80RWZEOWM1NXBZZHM5cWNpTTJxTWJOLXJ5SzVYdnVTaTVBbVJONDMzTVk5N2pZMU5jY1RxNjlSVDV4ZW9pZHRTcko2NXRtQlpXdzBLbTd5LUtxZ2RvVDRPQTJCX0tZNlNkRWNGYkZWbE1XZ2NoaTFjTkxNY1BKZE1OS2U",
 "CBMiqAFBVV95cUxPVU9NSWk2ejFucHFyb292WDJtVi1mbmJnSEc5MW1kTm03ZXdUN2FCYkktU041TzRtaUVWZ2k3Qng1RHNYbE1HdkVmMG9UV0pjQ3QxZWJhQTdMWC1GUnVndGl2YWQ1ang5bUtpY3Q0blZrbkNtbzNTY2NXM0ZoUFM3OC02dWRrbXpKTnc3VmowSWJ5S2FPZGQtS0RSVnhBaVpfRTQ0LVcwVnQ",
 "CBMi5wFBVV95cUxPYW42aXh6VHd1em1RSGZ4eWVER1FDOFBhSWFYa3BUUU5qMWVaTnl3UUhkejMxY3lodVlJeW9vNjdwWm9rX05KQzZiaUV2VHBYcndQSGhCUm1UcExlTk5VdW5CX1E0LUtyNmx4ajE2b2ZPLW05TUVrVTlCQmlfSU9BSS1KdDJraGtTUkhKNWVTQWhFemsyQUpueEpnMzEzNGkzZjJSd18tZUFhcG44enlHVWFCYnlxSE9lMFJ2VE1IeEpsdXB2TGM4RXZqR3VDQkxxM2lUVXpFS3pRdUZfeWR2dHd6QnNhSkU",
-"CBMinwFBVV95cUxQcy1raGt3RUNaa282ZUJaU1h3RkZReHY2OHhkenpuMXdyd0VRWFZLV1E5Zm5OUTI0Y0oyY3pKQXp2a2xjcEdJWkoyMGtIenNha3dUck5DaWlfY1ZBMzZEa2F5VE1zTHJtakxsQmtlTkZ5MVlOd0xDSTFHd0VqU0pPOVJ2MEpBNkNqOC1SRHkybzFPUFFyRDZvWGxUNFhINTQ"
+"CBMinwFBVV95cUxQcy1raGt3RUNaa282ZUJaU1h3RkZReHY2OHhkenpuMXdyd0VRWFZLV1E5Zm5OUTI0Y0oyY3pKQXp2a2xjcEdJWkoyMGtIenNha3dUck5DaWlfY1ZBMzZEa2F5VE1zTHJtakxsQmtlTkZ5MVlOd0xDSTFHd0VqU0pPOVJ2MEpBNkNqOC1SRHkybzFPUFFyRDZvWGxUNFhINTQ",
+"CBMiqgFBVV95cUxPNFc1RFNINWFfRTQ4Wk1SdnU1dENUekJDMUlBaTlkSmtoSlBLaDJKWmdzdlEtUGM1OUlzWHlhenR3bHFMY3F2cUFNYi1DNXpiQWJBdDhpN0Fnand2c0x3dlpTZVV4NXFZeVpZUGEybHluak9YdzRaTWlfMHlNVU1CZlZORmVkMmRpQXMwV1hISlI1OE1hQ2czVzB3ejViVXhObUR6VUFaVFo0dw"
 ],
 "keys": [
 "sieziehtschlussstrichcoraschumacherwillsohnenterbendochesgibteinproblem",
@@ -407,9 +408,10 @@
 "unfallindarmstadtprozessgegenhaftbefehldochnichtvomtisch",
 "nachclinteastwoodstodexfraudinabrichtihrschweigen",
 "johannlaferichwerdehoffentlichnichtandemkrebssterbensondernmit",
-"clinteastwood96sterbeurkundeenthülltdetailszuseinemtodundletztenruheort"
+"clinteastwood96sterbeurkundeenthülltdetailszuseinemtodundletztenruheort",
+"weihnachtslügeausgeldnotserkanyavuzrührtmitbeichte"
 ],
-"turn": 596,
+"turn": 597,
 "log": [
 [
 "Cora Schumacher",
@@ -435,6 +437,11 @@
 "Haftbefehl",
 "Hiphop.de",
 1798706656.2934554
+],
+[
+"Serkan Yavuz",
+"Promiflash",
+1798710059.338112
 ]
 ],
 "told": [
@@ -467,8 +474,13 @@
 "Haftbefehl",
 "смерть / здоровье",
 1798706656.2934554
+],
+[
+"Serkan Yavuz",
+"признание",
+1798710059.338112
 ]
 ],
 "day": "2026-12-31",
-"sent": 20
+"sent": 21
 }
