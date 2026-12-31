@@ -221,7 +221,8 @@
 "CBMiywFBVV95cUxOT2g1VXBmLW5jUkJrbkpCcUg0TUt1M3laTUdHZ2hQdVFGNTFUYmktbHJpaFN3NkJiUEFTWFBIZnI2UFk5YjVFU29kN3dVOVNqNERXMkpSZDN3YlhFUks1aWtrVjE3TUMzZU5xZ3dlZlYxY0hYcHpiYXdJUXAwZjAzcFdid1RuR3ZfMUhtWVg0VkJYamRFb2h4ekFvalhLY3g4ZS15ZjRQaHQxSTFxMWhYSUZ2T3F2LWhKQ2JGbU53Z3VETUx0bVJkYUM4QQ",
 "yt:video:T_LVDjrOkWA",
 "CBMi4wFBVV95cUxPenpURHFMLXBUcExHaEtxakNpSlppVldheG1tWUZ6VmV2bEtYRVJaN0FlYVpJcFVNaEdNU3FqMWVpcjc2WjhUel9tNUR4WmF3QXFUOUhRYmpNRFJqWjYtbEdyZlhSd05Fa2ZqaDZMNnlyNWFOaXFQY2s4akU5R3FJUW0zdG0wRE1QdUl0bGk1bWp6RENrcm1TNW5CS3V2V3VETU9kZC1mZy1yMkRrRXRUamY2MjNDVHNTd2pDWnZ1Q0VhcnFuNlZsOGp3MVA4alBnYW1PXy0yQzVzbmNOTnpobG5SMA",
-"CBMirgJBVV95cUxQQjJvOWZBTXJxS0xZbEhiNzJOWTFTVGxjdnpPeWxXaFFfQUNXbVl4czlraFNIVm9kYWdTXzgwSU9TRVJyZmJUXzJVQXhianJIVUxBWG9EeFZMY09BNFZlaGktYWtPaW1uQmdRZjZFZ3B1c05qWmNIQUFGVHBSQ1U4NzBZLXBjN2p4SDZqQlNxZUtYSWZTV2ViMlFKczNfWkVobzFzMHBnekRldUxDbEVrNlBmckJsUHhuMGtwRVNoTHVBc2hiWGFLeGhCdld1WTgwcjBZbUdDczV2aTg4WWxySDFuckJaaTFNX09ZalBQWnl1YjZKdWdQRU5xR1VkRm9OUkg3M0dIRkt4SmRzNmRDTmk1QXQ3S05DajVkWVh5MHhyX3ZDNXFKaFRYVi1zUQ"
+"CBMirgJBVV95cUxQQjJvOWZBTXJxS0xZbEhiNzJOWTFTVGxjdnpPeWxXaFFfQUNXbVl4czlraFNIVm9kYWdTXzgwSU9TRVJyZmJUXzJVQXhianJIVUxBWG9EeFZMY09BNFZlaGktYWtPaW1uQmdRZjZFZ3B1c05qWmNIQUFGVHBSQ1U4NzBZLXBjN2p4SDZqQlNxZUtYSWZTV2ViMlFKczNfWkVobzFzMHBnekRldUxDbEVrNlBmckJsUHhuMGtwRVNoTHVBc2hiWGFLeGhCdld1WTgwcjBZbUdDczV2aTg4WWxySDFuckJaaTFNX09ZalBQWnl1YjZKdWdQRU5xR1VkRm9OUkg3M0dIRkt4SmRzNmRDTmk1QXQ3S05DajVkWVh5MHhyX3ZDNXFKaFRYVi1zUQ",
+"CBMifEFVX3lxTE5TYWlWcW1CbDdqdzl5M241bHlHdVpabTZIX2xUTFhLLXUwM2pidnVMSndVOTRVelRtNlE4NjBxU1lCRVZ5RHh2dkhnOUt2UU81ZkRuaVV3OUh2TGRkcmlyWm1WdFNVcFhndXVEYnZlQlJBWEthV2NCV1hiQUU"
 ],
 "keys": [
 "exclutometlolavontilssemettreencouplepierreyvesbondonnesonavissansdétour",
@@ -444,9 +445,10 @@
 "toutlemondeestchoquégradurexportesonshegueyrunningclubàphuketsoushumiditémaxetav",
 "déchéancedenationalitéhollandeaouvertlaportenémésisveutlasuite",
 "tuvasvoircequejevaistefaireboobaetoliorchestrentunclashlesrappeurssaffronteronte",
-"mamèrenemajamaiscachélavéritémarionmaréchalsanstabousursonpèrebiologiqueunhommea"
+"mamèrenemajamaiscachélavéritémarionmaréchalsanstabousursonpèrebiologiqueunhommea",
+"slimaneestdevenupèrepourladeuxièmefoisetrévèleleprénomdesafille"
 ],
-"turn": 621,
+"turn": 622,
 "log": [
 [
 "Ester Expósito",
@@ -487,6 +489,11 @@
 "Booba",
 "Le Figaro",
 1798716273.7573369
+],
+[
+"Slimane",
+"Periskopi",
+1798718124.7017212
 ]
 ],
 "told": [
@@ -539,8 +546,13 @@
 "Booba",
 "ссора",
 1798716273.7573369
+],
+[
+"Slimane",
+"признание",
+1798718124.7017212
 ]
 ],
 "day": "2026-12-31",
-"sent": 27
+"sent": 28
 }
