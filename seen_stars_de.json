@@ -189,7 +189,8 @@
 "CBMirgFBVV95cUxNb2R2TGxrNFB6bmJuUHFENmE5OXRrcERFNnZGV2pmdlBuOWpnVGpGQXNNejN5OXEzb1VITUhLanRuYlFCbDI5X2RhZThsNlh3SnBqeVpOZHN6Yi1ReWJEV1lHOWJhRkZTRms2X1hFay16M0dOeC1tSkExVjBnU0lpVEVydEJGbThjTzFhd0c2MHpEaG1nWEsxY0pENy1UdEdkbEdBWGxuOXVRQVBCb0E",
 "CBMiywFBVV95cUxNc05aREZscGthaFJldEwxaHJfUjA2OUhON1B1M3J2d3JWak1UZy1oa2FtNFpOTHZkV01hVlM2TFRLR3A0S3g2Nk9HQ25ib0U0UDg4alBGelAtRV94dGVHdkI3MXg0VEFIWnlRMVkyaW5BV3REdkw2NHZjUGZBV21MOVRHODFPdXBzckVUQ2tWN0d3c08yX0M3N2JITFpLQzJzeTd4YUtmb3dtc3RCQ2NuOUhwaS00TG41V3ZQTFBxUWVGblVMWWFVV00tQQ",
 "CBMizAFBVV95cUxPcWwyaTcwc2hrektiSHRvb3lwX2Z0NzVKMWE3SXJMRXZ0bWExdmxtU0pDalJXQ1ktUFdpa1Vjd1lqdkt1emFvUDhRLWZqbDV1UEYxT3JSQmFMVjgzSHBfTHU0bHpoOWpEakJJNXpVdHJzeWNCczJLUkRrN2tFRU05bWwtbTg0OW1vSFAwTkxkYTRDR1ZfU09iVW84alE3dHhCZUV1M1JRQ25tRWE5LWZKenZQbEZBajNWRmJwWmsxSlUyYzc1a3VyMVdkMnY",
-"CBMipAFBVV95cUxNNEFqdURkWkdHeEpOcG5uU3VHekNfWmlKbDY2TllrYjRYTE5vWmNhV0p1Ti1obXdJTzF3OWRwNERwbTNvVkE5N2JsS2Rfak42Rm5EMFlTcjBMaEl0NHZrbHFnaWlUUUE5TVphaEswNWJWQ1ZEU2pWc0xUZ2xuSkc5WU5WalFFaUk5Mi00Rk5ENE93UGtQTU1uV3NtTVVIMGdQNzNYRA"
+"CBMipAFBVV95cUxNNEFqdURkWkdHeEpOcG5uU3VHekNfWmlKbDY2TllrYjRYTE5vWmNhV0p1Ti1obXdJTzF3OWRwNERwbTNvVkE5N2JsS2Rfak42Rm5EMFlTcjBMaEl0NHZrbHFnaWlUUUE5TVphaEswNWJWQ1ZEU2pWc0xUZ2xuSkc5WU5WalFFaUk5Mi00Rk5ENE93UGtQTU1uV3NtTVVIMGdQNzNYRA",
+"CBMidEFVX3lxTFBPbTRpbXlTWkYwdEhHSnBETmoxRnNMVFdSc0cySERtNXJjSV9JQmFFa05GclVfaXc4UHRuU0hEOUFtTHZiU2k1WDB5Z0hUUGwxOWJ4SHdkZktITmlIQV9USi14OVRZVzQyVU9TNUpRUF9LOGd2"
 ],
 "keys": [
 "sieziehtschlussstrichcoraschumacherwillsohnenterbendochesgibteinproblem",
@@ -381,9 +382,10 @@
 "fakevorwürfeliebesausfamilienzoffdiese10promigeschichtenließenuns2026nichtlos",
 "warumwillcoraschumacherihrensohnenterben",
 "sollsohndavidnichtserbendashatcoraschumachermitihremvermögenvor",
-"überraschendesausjannihönscheidhatsichvonpeerkusmagkgetrennt"
+"überraschendesausjannihönscheidhatsichvonpeerkusmagkgetrennt",
+"gilofarimdschungelkönig2026undjetztauchnochdiepeinlichkeitdesjahres"
 ],
-"turn": 567,
+"turn": 568,
 "log": [
 [
 "Cora Schumacher",
@@ -399,6 +401,11 @@
 "Cora Schumacher",
 "Joyn",
 1798700135.5505846
+],
+[
+"Gil Ofarim",
+"Schlagerprofis",
+1798701064.224671
 ]
 ],
 "told": [
@@ -406,8 +413,13 @@
 "Cora Schumacher",
 "деньги",
 1798688413.5654287
+],
+[
+"Gil Ofarim",
+"скандал",
+1798701064.224671
 ]
 ],
 "day": "2026-12-31",
-"sent": 7
+"sent": 8
 }
