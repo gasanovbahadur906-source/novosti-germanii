@@ -219,7 +219,9 @@
 "yt:video:6RuOpaJ_jlc",
 "CBMiwgFBVV95cUxQbFM3YWVBdjdvQlJjTHRwR200M2c4bW0xWXZWZklHaW93Y214ZGVhaWJQLVp4RVNobUJHN04zM0poWlVDelVIUGxYWE9RcmthdXlleG9OQXZyb0RnNURCVUlKZTlxVzhjVTFHeXBBOUtzMDl2MUh6TTVvTlJSc3dfV1RUQ1N3NmUxelRSUGcxdV81a1paWko0UnN3Z2wtRWdmY2Fsejdzc0ozWUdKSWw1ZzhhYnEtUVhBdGV3aGw1MGdVUQ",
 "CBMi2wFBVV95cUxPVUQ0OVcxeWpneWtscEZrQkZIMEwteHJlZ0FHY1ZwSUFEdEdlRE1uUkt4X0pZcmJ3eVgtM0EzZmpIckRzNzl6c0FtVXZWUVdBSGN4dF8wUUtIdm95UjViMjRVdlpRdmh5UmFjZG5vMGZvNnRGblBOaFJzeDNMQVVKUkZsQzN6VjFxVnA4ZjBJVXZhbzVKUzNzUWpvUE15bFJUVTV2Zk5BSXEtaXJ1eDhHSHhUYXJuTVB2d3E5WUxvU1VmbklYekJ6azBzUmkyYlFRaUVZX1ltMGhoanc",
-"CBMipwFBVV95cUxQZXVBaDBuYV9ub0RkTEhSN05EUkdTZkZLMzJKMmNGdWFZS2pQbnBwc2JocmF4cVV1eTVSNTJzY016UUdWcVAwLXRDOHFFYm1BSkxZNFRIN0lWeU1kc0w4WFlubzhtQWItZFFUUVhhTHN4RHdYQ2g5bVM0Q3BfV3RhbWZWM1paOC04Q0sxd0hhY25OZW0wRmNHZjAwdnhabGtxSFhVQ0ZLaw"
+"CBMipwFBVV95cUxQZXVBaDBuYV9ub0RkTEhSN05EUkdTZkZLMzJKMmNGdWFZS2pQbnBwc2JocmF4cVV1eTVSNTJzY016UUdWcVAwLXRDOHFFYm1BSkxZNFRIN0lWeU1kc0w4WFlubzhtQWItZFFUUVhhTHN4RHdYQ2g5bVM0Q3BfV3RhbWZWM1paOC04Q0sxd0hhY25OZW0wRmNHZjAwdnhabGtxSFhVQ0ZLaw",
+"CBMiugFBVV95cUxPc1MxT2RUQm5PUXRqWUppOTItOUZSOEp1ekxQWVJHNnZVSkVPcENYUENyTEN2enpvY0FlRWJMd2cyZjFLWkFQZG9qMUZwZ0RRdjBZTFdycXJvRlpZQmV3YmlDVUlJaTJfUUVvRDhQZHJRRnpRd2tpU0tkS0FNRzcxbDV2cWprV1ZYczdqZGJNU0tKcTVEMUxqakYyUzRmYU41UDFXdHItSi1uM0NuZXFzYzR6Q1lMdHgxZUE",
+"CBMivwFBVV95cUxPdkJ3ZndneTI0ai12SWhLSlBFcWZBcDF2QnNtdTd1cHpnSk8xdm03SjYxcm5xb1k1dEl6N2dCZjlFNExDYU1uYWk5SnNyTFZ5d1hnU3MzYlIySDk5SDJEZy1mMHh6Z3dPSDY4ZWlsSnRGUVRlcXpkUlFkV0lQb0Vhd3hlVXNfXzlzajd2U1VqV2FjOTFMUlBFakN5T1ROeFplSzE5R2NVbW5iVlJmNzhDcXo0TnRuY2lBOU84TU9WUQ"
 ],
 "keys": [
 "sieziehtschlussstrichcoraschumacherwillsohnenterbendochesgibteinproblem",
@@ -441,15 +443,12 @@
 "montezeigtseinneuesauto",
 "56jährigertatverdächtigerwarvorbestraftgerichterlässthaftbefehlwegenachtfachenmo",
 "fremdgehenliebesausundtveklatswasfüreinrealityjahr2026",
-"unglaublichpeinlichjankellerechnetmitböllerfansab"
+"unglaublichpeinlichjankellerechnetmitböllerfansab",
+"leniklumzeigtneuesfamilienmitgliedunderntetshitstorm",
+"zigarettenzoffbeimgroßenausmistenbestechungsvorwurfaufdempromihof"
 ],
-"turn": 631,
+"turn": 632,
 "log": [
-[
-"Haftbefehl",
-"Hiphop.de",
-1798706656.2934554
-],
 [
 "Serkan Yavuz",
 "Promiflash",
@@ -464,6 +463,11 @@
 "Haftbefehl",
 "SZ.de",
 1798715959.1724892
+],
+[
+"Leni Klum",
+"TAG24",
+1798721215.8236623
 ]
 ],
 "told": [
@@ -506,8 +510,13 @@
 "Bushido",
 "скандал",
 1798711606.6428733
+],
+[
+"Leni Klum",
+"скандал",
+1798721215.8236623
 ]
 ],
 "day": "2026-12-31",
-"sent": 36
+"sent": 38
 }
