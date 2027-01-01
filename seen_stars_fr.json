@@ -293,7 +293,8 @@
 "CBMiwwFBVV95cUxQMDVKMU1MbzdUcTZtQWxBQmhMS2lHdEpaSTI1bW1MRGh0bnY4dTI3WDhyOW9FcVpCaUg0cHktRE1ZSWVEYzd3UnFXaG1Nal8zUjZZNmV1UnEzY0hJZkczY3NMRzJVcFJfdFNGU25wQmZHVjYxY2JUTHZ1TGg1SnpZWFNJZm11c2tIX2hiVnptN2NzNzkxbXlXYWtmSTEteXlVM1hlYWRubHpQTFZ2SHMzaDlBSnJuX2l0OVJLWmV4RTNZR0U",
 "CBMi9gFBVV95cUxPa1BBUDdGaEd5UV96OEVHa0J3dGRaczA2cEJpQVlSbFdyUlhQR1I0SXp1NDIwM2Nzb3Q1Z25aMUI2V0szSDd5NHNfNUhaaDNwdWFiVUtpLWo3Q3VvUmVlUVBjUEM4bmdoRVlhRURXeHUxZ09rUEkzRmZGQ2VCMHM3TjV4dzRkS0lOeVc4SEJ4dFpha1RBYW1yb0dwUkpsZHhSc1JNTTRqMDhKS1RxWUZ6QTFQM0lrNl9xWmx1UVQ2MThXQTBMUjhfNkVtSXBhbWRSc092RmYxN0JoTGNGMVdIMHQwU0E4UG9hOFVVekJFa3RYYjRyU3c",
 "yt:video:5Qra8m1g8Tg",
-"CBMiuAFBVV95cUxNRUlWTHhGelFxaE9wRjMwM0VNNVVQWENCWnVfNUtRWmVsd1M0ZUY0cjNvNFZGY0xaUlZadDdyRU5PQ25rNWhRUG9ocXQtS0tPQzFFc0JJaWtZRURrUkZjX3V5Z2VJTzdka3dQcksyMXZ6QWk5c2ptYXlMT24wRDZrdEs0elZMRnBLSlFBV2NCUldyNGJ6Q201X19oUTVfby1ENEZJWW9lUkRXX1BoTHlmZUotN195ZTIw"
+"CBMiuAFBVV95cUxNRUlWTHhGelFxaE9wRjMwM0VNNVVQWENCWnVfNUtRWmVsd1M0ZUY0cjNvNFZGY0xaUlZadDdyRU5PQ25rNWhRUG9ocXQtS0tPQzFFc0JJaWtZRURrUkZjX3V5Z2VJTzdka3dQcksyMXZ6QWk5c2ptYXlMT24wRDZrdEs0elZMRnBLSlFBV2NCUldyNGJ6Q201X19oUTVfby1ENEZJWW9lUkRXX1BoTHlmZUotN195ZTIw",
+"CBMiowFBVV95cUxPT1Q1NFllTE9KVzU3Uks1elF6cVBPSzNNb2hBMXY5ZmxTVnFqUXdiVDhfclVlTEpaYUtNa3g2M0M1OVoyNWJiWG1hT0tUYzlVM21rQXNYVXZGa1lqb0lqM1ptcmlWWF9CZDNkTFdKMzBCaXIxSGNkM29TWm1kbDM4cWpORGxTWXRncVNHZlItZlVueWUwZ3pKWXFaYmwxNktPOHFN"
 ],
 "keys": [
 "exclutometlolavontilssemettreencouplepierreyvesbondonnesonavissansdétour",
@@ -588,10 +589,17 @@
 "gkbarryévoquesaruptureavecellarutherford",
 "sixmoisaprèsavoirquittématignoncetancienpremierministrebrisaituntabouenannonçant",
 "lamusiquedelacrimmerappellelemomentoùjebrûle",
-"septàhuitvianneyseconfiedansleportraitdelasemainecedimanche3janvier"
+"septàhuitvianneyseconfiedansleportraitdelasemainecedimanche3janvier",
+"laeticiahallydayfaceàuneannée2027soushautetension"
 ],
-"turn": 934,
-"log": [],
+"turn": 935,
+"log": [
+[
+"Laeticia Hallyday",
+"Dosya Haber",
+1798814638.386582
+]
+],
 "told": [
 [
 "Vanessa Paradis",
@@ -602,8 +610,13 @@
 "Patrick Bruel",
 "смерть / здоровье",
 1798794520.571185
+],
+[
+"Laeticia Hallyday",
+"ссора",
+1798814638.386582
 ]
 ],
 "day": "2027-01-01",
-"sent": 27
+"sent": 28
 }
