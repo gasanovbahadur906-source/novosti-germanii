@@ -320,7 +320,8 @@
 "yt:video:enjAGKcifp0",
 "CBMingFBVV95cUxNZUNjWEZRZTAtZlZhM2VpOS1VOGZ1VGVLT1A1NWdEcEdieHl4SzZvWnlJeWgyQkRlMVp3aWhHdjR3TXFQS0pUcUJMaTJVUlJsd3o0MFpBNUFGQ29MckVvUGxreWpwOVRwdTdrMWcyR3FTUlQtNXMyQmp3dmprekdYclNadU5ZUV9Cb2FGRnJrdUZaQmlzUVlnN1YteDY5QQ",
 "CBMizAJBVV95cUxQTmxCOGZwUXdIUEJHaDhERDRQYTlsSWFvUkRTZTRvUU93dmJIUVlkblNYRk4xb1ZwN0UyZGF5Qm0zZ2Jkd0VlRGZPSXBZTTRDcTNsa2lNN3lSY0pGOVVkMGhqZUppZ1k5Z0NGbTNTOThZQ2pTTDFLeXc5LVRSRkFMRkZlTDJKVG56c0dXdVpFRjNKTWJDWWtOa3FlQ0Nhd3JHY05GZ1NJT2xoZjAxelhMa0tqVUxrODZ2V29fYUgyTWE5MEs4QkxYVnl3ZWR1c3dDb1lCUXRNWmdSQlVvWkJVd0RLM3ZJVnlNenE4elNxc2Nmc3ppT2NHVTNoX3ZkMXRYeXRLcE5yYnUwMXlIb005Y3A0Ry1YcFpndDhvS3hpNXVUd1E2UE53Vy1qR2FrbTY3Y2hUY3lUZkJwMUNGYWFFQWV4ckN4c2N5NUx3LQ",
-"yt:video:zbGgPCWcMhw"
+"yt:video:zbGgPCWcMhw",
+"CBMiqgJBVV95cUxQQ0pKTW9wTW5TUnNGd3JvV0tTZlFnMVFDcFZBek53d3MzMHRjTVNLUEJmaG5kdjNXZUh5MEhjM21yTkpaX1pQcG1ubGszbEliWUNaX1JzR1p3VXFmTmxlQmU1QWdzRWNDRjhUckNHYzdqNWE3ZUVqZF9WRnFXRUhDSVQwSDUwajJMMTNoN0xlU1Y5dEdFNFRINjN4MmdIOFBtLXllUFpfLXVUOXZCNjN5THRrSUF3VlpOVlJOUzAwdGw5QmItT3pRc0oxRUhFeVp0TUl6b2VEMkRnd0NHN2hqaWZwd0lvZG5xZ1RmeXFzWkhwdjNTMlp2dE9scEowajc5aWJRN0xkS19weGhiMVQ0TmJJakRzeXNYOFh6RVdFbk9xMkxZMFYtN2Jn"
 ],
 "keys": [
 "exclutometlolavontilssemettreencouplepierreyvesbondonnesonavissansdétour",
@@ -642,14 +643,20 @@
 "arrivéedenouveauxmembresàlavilla",
 "staracademyleshuitéliminésontrépétéavantlerepêchagedesamedi",
 "unen1reslautreen1relcommentdavidcoscasetraphaëlcarlierdevenusmcflyetcarlitoonttr",
-"jeunescontrevieuxsurrmclécolevamalfautilcouperdanslesretraites"
+"jeunescontrevieuxsurrmclécolevamalfautilcouperdanslesretraites",
+"laeticiahallydaypourlenouvelanlaveuvedejohnnyretrouveunacteurquiafaitplusde75mil"
 ],
-"turn": 1007,
+"turn": 1008,
 "log": [
 [
 "Mcfly et Carlito",
 "Gala",
 1798833810.219536
+],
+[
+"Laeticia Hallyday",
+"Gala",
+1798837187.1860003
 ]
 ],
 "told": [
@@ -667,8 +674,13 @@
 "Mcfly et Carlito",
 "деньги",
 1798833810.219536
+],
+[
+"Laeticia Hallyday",
+"деньги",
+1798837187.1860003
 ]
 ],
 "day": "2027-01-01",
-"sent": 54
+"sent": 55
 }
